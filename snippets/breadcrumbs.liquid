@@ -1,5 +1,6 @@
 {% liquid
   assign show_home = show_home | default: true, allow_false: true
+
 %}
 
 <nav class="breadcrumbs" role="navigation" aria-label="breadcrumbs">
@@ -166,13 +167,95 @@
     {%- endcase -%}
   </ol>
 </nav>
-{% comment %}
 
-This file has been rewritten to preserve the original behavior.
+{%- comment -%}
+  Portal breadcrumbs.
 
----
-Changes:
-- from: "{%- when 'collection' and collection.handle -%}"
-  to: "{%- when 'collection' -%}"
-  position: 2323..2348
-{% endcomment %}
+  When a visitor reaches a product from a page or collection of this store
+  (e.g. the portal landing page), the first crumb "Home" becomes a fixed label
+  linking back to that page, instead of showing the page's own title
+  (for example "Welcome, <name>"):
+
+    All Catalogs > [category] > Product
+
+  [category] is whatever the product page already shows (custom breadcrumbs
+  metafield, or the collection in the URL). If there is none, the product's
+  first collection is used. Search, bookmarks, other sites and the home page
+  keep the normal breadcrumbs.
+{%- endcomment -%}
+{%- if template.name == 'product' -%}
+  {%- liquid
+    assign portal_root_label = 'All Catalogs'
+    assign fallback_title = ''
+    assign fallback_url = ''
+    for product_collection in product.collections
+      unless product_collection.handle == 'all' or product_collection.handle == 'frontpage'
+        assign fallback_title = product_collection.title
+        assign fallback_url = product_collection.url
+        break
+      endunless
+    endfor
+  -%}
+  <script>
+    (function () {
+      var ROOT_LABEL = {{ portal_root_label | json }};
+      var FALLBACK_TITLE = {{ fallback_title | json }};
+      var FALLBACK_URL = {{ fallback_url | json }};
+
+      function run() {
+        try {
+          // Look the list up each time: the swatch component replaces the
+          // breadcrumbs markup when the visitor switches product.
+          var list = document.querySelector('.breadcrumbs__list');
+          if (!list || list.dataset.originApplied || !document.referrer) return;
+
+          var ref = new URL(document.referrer);
+          if (ref.origin !== location.origin) return;
+          if (!/\/(pages|collections)\//.test(ref.pathname) || ref.pathname.indexOf('/products/') !== -1) return;
+
+          var items = Array.prototype.slice.call(list.querySelectorAll('.breadcrumbs__item'));
+          var home = items[0];
+          var last = items[items.length - 1];
+          if (!home || !last || home === last || home.querySelector('svg')) return;
+
+          var homeLink = home.querySelector('a');
+          if (!homeLink) return;
+          homeLink.textContent = ROOT_LABEL;
+          homeLink.href = ref.pathname;
+
+          var middle = items.slice(1, -1);
+
+          // Drop a leading duplicate of the root label (e.g. already in the metafield)
+          if (middle.length && (middle[0].textContent || '').trim().toLowerCase() === ROOT_LABEL.toLowerCase()) {
+            middle[0].remove();
+            middle.shift();
+          }
+
+          // No category shown yet: use the product's collection
+          if (!middle.length && FALLBACK_TITLE && FALLBACK_URL) {
+            var li = document.createElement('li');
+            li.className = 'breadcrumbs__item eyebrow-2xs';
+
+            var icon = last.querySelector('svg');
+            if (icon) li.appendChild(icon.cloneNode(true));
+
+            var link = document.createElement('a');
+            link.className = 'breadcrumbs__link eyebrow-2xs';
+            link.href = FALLBACK_URL;
+            link.textContent = FALLBACK_TITLE;
+            li.appendChild(link);
+
+            list.insertBefore(li, last);
+          }
+
+          list.dataset.originApplied = 'true';
+        } catch (e) {}
+      }
+
+      run();
+
+      // The swatch component swaps products without a page load and then fires this event.
+      window.addEventListener('product:changed', run);
+    })();
+  </script>
+{%- endif -%}

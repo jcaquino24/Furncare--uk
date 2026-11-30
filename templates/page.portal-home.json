@@ -8,153 +8,509 @@
  * ------------------------------------------------------------
  */
 {
+  "layout": "customer-portal",
   "sections": {
-    "faqs_Lwg9Cg": {
-      "type": "faqs",
+    "featured_blocks_kEJTiG": {
+      "type": "featured-blocks",
       "blocks": {
-        "faq_zdCQx6": {
-          "type": "faq",
+        "block_fQQn84": {
+          "type": "block",
           "settings": {
-            "question": "How can I place an order?",
-            "answer": "<p>You can place an order by any of the following methods:</p><ul><li>online</li><li>email to <a href=\"mailto:sales@furncare.co.uk\">sales@furncare.co.uk</a></li><li>call <a href=\"tel:01603664900\">01603 664 900</a></li><li>via our website’s online chat function</li></ul><p>Our advisors will be able to talk through your purchase and offer advice based on your requirements. Please advise when placing your order if you have a purchase order number and if there are any special delivery instructions i.e. difficult access, stairs etc.</p><p>Once your order has been placed, you will receive a confirmation email along with any additional information you need to know and our operations team will then be in contact to book your delivery date.</p>"
+            "image": "shopify://shop_images/icon-logo.svg",
+            "caption": "",
+            "lightbox_caption": ""
           }
         },
-        "faq_mW9d3H": {
-          "type": "faq",
+        "block_9UVM3c": {
+          "type": "block",
           "settings": {
-            "question": "What are your delivery terms and where do you deliver to?",
-            "answer": "<p>Please refer to </p>"
-          }
-        },
-        "faq_iVhRLj": {
-          "type": "faq",
-          "settings": {
-            "question": "What are my payment options?",
-            "answer": "<p>New customers:</p>"
-          }
-        },
-        "faq_DhwLYE": {
-          "type": "faq",
-          "settings": {
-            "question": "When will I receive my order?",
-            "answer": "<p>For in stock items</p>"
-          }
-        },
-        "faq_D6hfGm": {
-          "type": "faq",
-          "settings": {
-            "question": "What should I expect on the day of my delivery?",
-            "answer": "<p>We pride ourselves</p>"
-          }
-        },
-        "faq_YYzig7": {
-          "type": "faq",
-          "settings": {
-            "question": "Are my items covered under a guarantee?",
-            "answer": "<p>Our general guarantee terms are as below</p>"
-          }
-        },
-        "faq_FNAWrc": {
-          "type": "faq",
-          "settings": {
-            "question": "Are your furniture and soft furnishings fire retardant?",
-            "answer": "<p>All of our upholstery and textiles are fire retardant and wherever applicable all of our furniture is also Crib 5 FR.</p>"
-          }
-        },
-        "faq_hW9E4x": {
-          "type": "faq",
-          "settings": {
-            "question": "I have a project I'd like to discuss, will you visit my home?",
-            "answer": "<p>We'd love to hear more about your project!</p>"
-          }
-        },
-        "faq_k3HngJ": {
-          "type": "faq",
-          "settings": {
-            "question": "Is faux leather upholstery the best option for my home?",
-            "answer": "<p>There are a wide range of healthcare upholstery options and in many cases both textile and faux leather upholstery would be suitable. Our advisors are happy to recommend upholsteries based on your requirements and the type of care you provide. Please discuss this with us when placing your order if you would like any guidance.</p>"
-          }
-        },
-        "faq_HeftDM": {
-          "type": "faq",
-          "settings": {
-            "question": "What sectors do you supply to?",
-            "answer": "<p>We supply to elderly care, including dementia and nursing, supported living, learning and physical disability homes and also more challenging environments.</p><p>As some products aren’t suitable for certain sectors, you can navigate through our menus on the homepage to the sector you require and the products that we would recommend. Our team are also able to offer advice on the suitability of a product for your environment.</p>"
-          }
-        },
-        "faq_77ewXj": {
-          "type": "faq",
-          "settings": {
-            "question": "How do I care for my products?",
-            "answer": "<p>To find out how to look after your products in the best way possible, please read our cleaning and laundering guides, which contain step by step processes and top tips when it comes to caring for your products.</p>"
-          }
-        },
-        "faq_iC36hH": {
-          "type": "faq",
-          "settings": {
-            "question": "Do you have a showroom?",
-            "answer": "<p>Yes. Our showroom is available for visits subject to booking. Please call 01603 664900 or email sales@furncare.co.uk to arrange a viewing. Alternatively, we offer a sample van service where we can bring products to you.</p>"
-          }
-        },
-        "faq_LGQt4L": {
-          "type": "faq",
-          "settings": {
-            "question": "Can you remove old furniture when you deliver?",
-            "answer": "<p>Our furniture removal service was introduced to provide a completely hassle-free service for our clients. As old furniture and furnishings are always disposed of responsibly (materials are recycled where possible), this service does come at a small extra cost per item. Get in touch with our team today to request a quotation for this service.</p>"
-          }
-        },
-        "faq_CqbGNm": {
-          "type": "faq",
-          "settings": {
-            "question": "My payment isn't going through online. What do I do?",
-            "answer": "<p>While it may seem obvious, please check you have the necessary funds in the account you are using. Check through the card details inputted for typos in the long card number, name on the card, expiry date or CCV number. If you are still having issues then please contact us, either through our web chat, email or give us a call.</p>"
-          }
-        },
-        "faq_jQitw7": {
-          "type": "faq",
-          "settings": {
-            "question": "Can you measure up our windows for curtains or blinds?",
-            "answer": "<p>We will come out to your locations to measure up if you are dressing 6 windows or more. If you are dressing less than 6 windows then we would charge a callout fee.</p>"
+            "image": "shopify://shop_images/careuk.png",
+            "caption": "",
+            "lightbox_caption": ""
           }
         }
       },
       "block_order": [
-        "faq_zdCQx6",
-        "faq_mW9d3H",
-        "faq_iVhRLj",
-        "faq_DhwLYE",
-        "faq_D6hfGm",
-        "faq_YYzig7",
-        "faq_FNAWrc",
-        "faq_hW9E4x",
-        "faq_k3HngJ",
-        "faq_HeftDM",
-        "faq_77ewXj",
-        "faq_iC36hH",
-        "faq_LGQt4L",
-        "faq_CqbGNm",
-        "faq_jQitw7"
+        "block_fQQn84",
+        "block_9UVM3c"
       ],
       "disabled": true,
-      "name": "FAQs",
+      "name": "Featured Blocks",
       "settings": {
-        "faq_title": "Frequently Asked Questions",
-        "title_element": "h2",
-        "faq_text": "Scroll down for answers to our FAQs. If you can't find an answer to your question, give us a call on 01603 664900 or start a web chat and we'd be happy to help.",
-        "title_alignment": "center",
         "colour_scheme": "base-white-01",
-        "padding": "default"
+        "title": "",
+        "padding": "wide",
+        "layout": "line_grid",
+        "enable_lightbox": false
       }
     },
     "main": {
-      "type": "page",
+      "type": "portal-home",
+      "blocks": {
+        "link_ETmqag": {
+          "type": "link",
+          "settings": {
+            "title": "My Schemes",
+            "description": "",
+            "link": ""
+          }
+        },
+        "link_jcR3nD": {
+          "type": "link",
+          "settings": {
+            "title": "All Products",
+            "description": "",
+            "link": ""
+          }
+        },
+        "link_z3LGcf": {
+          "type": "link",
+          "settings": {
+            "title": "Contact Account Manager",
+            "description": "",
+            "link": "shopify://pages/contact-us"
+          }
+        },
+        "link_mWxXKH": {
+          "type": "link",
+          "settings": {
+            "title": "Portal Settings",
+            "description": "",
+            "link": "https://furncare.co.uk"
+          }
+        }
+      },
+      "block_order": [
+        "link_ETmqag",
+        "link_jcR3nD",
+        "link_z3LGcf",
+        "link_mWxXKH"
+      ],
+      "disabled": true,
       "settings": {
-        "show_title": false
+        "heading": "Welcome",
+        "text": "",
+        "section_padding": "--spacing-md"
+      }
+    },
+    "portal_tabs_QcQP8n": {
+      "type": "portal-tabs",
+      "blocks": {
+        "catalog_hierarchy_p7aXsW": {
+          "type": "catalog_hierarchy",
+          "settings": {
+            "title": "All Schemes"
+          }
+        },
+        "catalog_node_qk9kGj": {
+          "type": "catalog_node",
+          "settings": {
+            "catalog_id": "Bedroom",
+            "parent_id": "",
+            "title": "Bedrooms",
+            "link_url": "",
+            "card_image": "shopify://shop_images/Bedrooms_10.jpg",
+            "collections": [
+              "care-uk-scheme-c"
+            ]
+          }
+        },
+        "catalog_node_hM7pRj": {
+          "type": "catalog_node",
+          "settings": {
+            "catalog_id": "Lounge",
+            "parent_id": "",
+            "title": "Lounge",
+            "link_url": "",
+            "card_image": "shopify://shop_images/Willow_Lodge_Vol_2-22.jpg",
+            "collections": []
+          }
+        },
+        "catalog_node_EkRQLy": {
+          "type": "catalog_node",
+          "settings": {
+            "catalog_id": "Dining Room",
+            "parent_id": "",
+            "title": "Dining Room",
+            "link_url": "",
+            "card_image": "shopify://shop_images/Lounge_One_18_f89e957a-59d1-4b6e-8289-5e795ab0eaf4.jpg",
+            "collections": []
+          }
+        },
+        "catalog_node_m3X8Gd": {
+          "type": "catalog_node",
+          "settings": {
+            "catalog_id": "Cafe",
+            "parent_id": "",
+            "title": "Cafe",
+            "link_url": "",
+            "card_image": "shopify://shop_images/Cafe_with_blinds.png",
+            "collections": []
+          }
+        },
+        "catalog_node_ijP84x": {
+          "type": "catalog_node",
+          "settings": {
+            "catalog_id": "Reception",
+            "parent_id": "",
+            "title": "Reception",
+            "link_url": "",
+            "card_image": "shopify://shop_images/PREG2375.jpg",
+            "collections": []
+          }
+        },
+        "products_ebH7qW": {
+          "type": "products",
+          "settings": {
+            "title": "All Products",
+            "collection": "care-uk-scheme-c",
+            "product_limit": 50
+          }
+        },
+        "contact_TPcLmM": {
+          "type": "contact",
+          "settings": {
+            "title": "Contact Account Manager",
+            "custom_html": "<div class=\"contact-details\">\n  <p>If you would like any help with your furniture requirements, please contact Randal Southall</strong>.</p>\n\n  <p>\n    <strong>Email:</strong>\n    <a href=\"mailto:Randal.southall@furncare.co.uk\">Randal.southall@furncare.co.uk</a>\n  </p>\n\n  <p>\n    <strong>Phone:</strong>\n    <a href=\"tel:07384796549\">07384 796549</a>\n  </p>\n</div>\n<style>\n.contact-details {\n  background: #f8f8f8;\n  padding: 20px;\n  border-radius: 8px;\n  border-left: 4px solid #000;\n  margin: 20px 0;\n}\n\n.contact-details p {\n  margin: 0 0 10px;\n  line-height: 1.6;\n}\n\n.contact-details p:last-child {\n  margin-bottom: 0;\n}\n\n.contact-label {\n  font-weight: 600;\n}\n\n.contact-details a {\n  color: #000;\n  text-decoration: none;\n}\n\n.contact-details a:hover {\n  text-decoration: underline;\n}\n</style>",
+            "button_label": "",
+            "button_link": ""
+          }
+        },
+        "link_p8mLnL": {
+          "type": "link",
+          "settings": {
+            "title": "Quote Basket",
+            "link": "/cart?view=print"
+          }
+        }
+      },
+      "block_order": [
+        "catalog_hierarchy_p7aXsW",
+        "catalog_node_qk9kGj",
+        "catalog_node_hM7pRj",
+        "catalog_node_EkRQLy",
+        "catalog_node_m3X8Gd",
+        "catalog_node_ijP84x",
+        "products_ebH7qW",
+        "contact_TPcLmM",
+        "link_p8mLnL"
+      ],
+      "name": "Portal tabs",
+      "settings": {
+        "heading": "Welcome",
+        "section_padding": "--spacing-2xl",
+        "tab_font_size": 16,
+        "tab_font_weight": "400",
+        "tab_padding_x": 20,
+        "tab_padding_y": 14,
+        "scheme_columns_desktop": 3,
+        "scheme_columns_mobile": 1,
+        "products_columns_desktop": 4,
+        "products_columns_mobile": 1
+      }
+    },
+    "catalog_cards_pb8Bbt": {
+      "type": "catalog-cards",
+      "blocks": {
+        "catalog_cnBPMg": {
+          "type": "catalog",
+          "settings": {
+            "link": "shopify://collections/best-sellers",
+            "title": "Dark Products",
+            "image": "shopify://shop_images/Ocean_01d08094-657e-4bad-9f36-e14f469c30f8.png",
+            "collection": ""
+          }
+        },
+        "catalog_VGMJLM": {
+          "type": "catalog",
+          "settings": {
+            "link": "",
+            "title": "",
+            "collection": "beds"
+          }
+        }
+      },
+      "block_order": [
+        "catalog_cnBPMg",
+        "catalog_VGMJLM"
+      ],
+      "disabled": true,
+      "name": "Catalog cards",
+      "settings": {
+        "title": ""
+      }
+    },
+    "koz_dynamic_grid_Xgrrmb": {
+      "type": "koz-dynamic-grid",
+      "blocks": {
+        "item_xfTkLW": {
+          "type": "item",
+          "settings": {
+            "column_width": 2,
+            "row_width": 1,
+            "heading": "<h2>Shop by Color Schemes</h2>",
+            "heading_custom": false,
+            "heading_font": "josefin_sans_n4",
+            "heading_size": 20,
+            "heading_size_mobile": 20,
+            "heading_height": 150,
+            "heading_align": "left",
+            "heading_align_mobile": "left",
+            "text": "<p>Lorem ipsum dolor sit amet, Lorem ipsum dolor sit amet, &nbsp;Lorem ipsum dolor sit amet</p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 16,
+            "text_size_mobile": 15,
+            "text_height": 180,
+            "text_mt": 8,
+            "text_align": "left",
+            "text_align_mobile": "left",
+            "youtube_shorts_id": "",
+            "button": "",
+            "button_url": "",
+            "button_custom": false,
+            "button_font": "josefin_sans_n4",
+            "button_size": 16,
+            "button_size_mobile": 16,
+            "button_height": 100,
+            "button_width": 200,
+            "button_width_mobile": 200,
+            "button_mt": 16,
+            "button_mt_mobile": 16,
+            "button_padding_vertical": 16,
+            "button_padding_vertical_mobile": 16,
+            "button_padding_horizontal": 24,
+            "button_padding_horizontal_mobile": 24,
+            "button_radius": 4,
+            "button_border_thickness": 1,
+            "button_align": "center",
+            "button_align_mobile": "center",
+            "button_style": "non_outline",
+            "image_position": "bottom",
+            "image_position_mobile": "right",
+            "image_width": 100,
+            "image_width_mobile": 100,
+            "image_radius": 0,
+            "image_border_thickness": 0,
+            "image_ratio": "square",
+            "image_ratio_mobile": "square",
+            "hide_image": false,
+            "background_color": "#ffffff",
+            "background_gradient": "",
+            "item_border_color": "#000000",
+            "item_heading_color": "#121212",
+            "item_heading_gradient": "",
+            "item_text_color": "#121212",
+            "image_border_color": "#121212",
+            "button_color": "#ffffff",
+            "button_hover_color": "#ffffff",
+            "button_bg_color": "#000000",
+            "button_bg_hover_color": "#000000",
+            "button_border_color": "#000000",
+            "button_border_hover_color": "#000000"
+          }
+        },
+        "item_GxiegM": {
+          "type": "item",
+          "settings": {
+            "column_width": 2,
+            "row_width": 1,
+            "heading": "<h2>Shop&nbsp;</h2>",
+            "heading_custom": false,
+            "heading_font": "josefin_sans_n4",
+            "heading_size": 20,
+            "heading_size_mobile": 20,
+            "heading_height": 150,
+            "heading_align": "left",
+            "heading_align_mobile": "left",
+            "text": "<p>Lorem ipsum dolor sit amet, Lorem ipsum dolor sit amet, &nbsp;Lorem ipsum dolor sit amet</p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 16,
+            "text_size_mobile": 15,
+            "text_height": 180,
+            "text_mt": 8,
+            "text_align": "left",
+            "text_align_mobile": "left",
+            "youtube_shorts_id": "",
+            "button": "",
+            "button_url": "",
+            "button_custom": false,
+            "button_font": "josefin_sans_n4",
+            "button_size": 16,
+            "button_size_mobile": 16,
+            "button_height": 100,
+            "button_width": 200,
+            "button_width_mobile": 200,
+            "button_mt": 16,
+            "button_mt_mobile": 16,
+            "button_padding_vertical": 16,
+            "button_padding_vertical_mobile": 16,
+            "button_padding_horizontal": 24,
+            "button_padding_horizontal_mobile": 24,
+            "button_radius": 4,
+            "button_border_thickness": 1,
+            "button_align": "center",
+            "button_align_mobile": "center",
+            "button_style": "non_outline",
+            "image_position": "bottom",
+            "image_position_mobile": "bottom",
+            "image_width": 100,
+            "image_width_mobile": 100,
+            "image_radius": 0,
+            "image_border_thickness": 0,
+            "image_ratio": "square",
+            "image_ratio_mobile": "square",
+            "hide_image": false,
+            "background_color": "#ffffff",
+            "background_gradient": "",
+            "item_border_color": "#000000",
+            "item_heading_color": "#121212",
+            "item_heading_gradient": "",
+            "item_text_color": "#121212",
+            "image_border_color": "#121212",
+            "button_color": "#ffffff",
+            "button_hover_color": "#ffffff",
+            "button_bg_color": "#000000",
+            "button_bg_hover_color": "#000000",
+            "button_border_color": "#000000",
+            "button_border_hover_color": "#000000"
+          }
+        },
+        "item_PjhBLE": {
+          "type": "item",
+          "settings": {
+            "column_width": 2,
+            "row_width": 1,
+            "heading": "<h2>Shop&nbsp;</h2>",
+            "heading_custom": false,
+            "heading_font": "josefin_sans_n4",
+            "heading_size": 20,
+            "heading_size_mobile": 20,
+            "heading_height": 150,
+            "heading_align": "left",
+            "heading_align_mobile": "left",
+            "text": "<p>Lorem ipsum dolor sit amet, Lorem ipsum dolor sit amet, &nbsp;Lorem ipsum dolor sit amet</p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 16,
+            "text_size_mobile": 15,
+            "text_height": 180,
+            "text_mt": 8,
+            "text_align": "left",
+            "text_align_mobile": "left",
+            "youtube_shorts_id": "",
+            "button": "",
+            "button_url": "",
+            "button_custom": false,
+            "button_font": "josefin_sans_n4",
+            "button_size": 16,
+            "button_size_mobile": 16,
+            "button_height": 100,
+            "button_width": 200,
+            "button_width_mobile": 200,
+            "button_mt": 16,
+            "button_mt_mobile": 16,
+            "button_padding_vertical": 16,
+            "button_padding_vertical_mobile": 16,
+            "button_padding_horizontal": 24,
+            "button_padding_horizontal_mobile": 24,
+            "button_radius": 4,
+            "button_border_thickness": 1,
+            "button_align": "center",
+            "button_align_mobile": "center",
+            "button_style": "non_outline",
+            "image_position": "bottom",
+            "image_position_mobile": "right",
+            "image_width": 100,
+            "image_width_mobile": 100,
+            "image_radius": 0,
+            "image_border_thickness": 0,
+            "image_ratio": "square",
+            "image_ratio_mobile": "square",
+            "hide_image": false,
+            "background_color": "#ffffff",
+            "background_gradient": "",
+            "item_border_color": "#000000",
+            "item_heading_color": "#121212",
+            "item_heading_gradient": "",
+            "item_text_color": "#121212",
+            "image_border_color": "#121212",
+            "button_color": "#ffffff",
+            "button_hover_color": "#ffffff",
+            "button_bg_color": "#000000",
+            "button_bg_hover_color": "#000000",
+            "button_border_color": "#000000",
+            "button_border_hover_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "item_xfTkLW",
+        "item_GxiegM",
+        "item_PjhBLE"
+      ],
+      "disabled": true,
+      "name": "Kozler Grid",
+      "settings": {
+        "body_columns": "6",
+        "body_gap": 16,
+        "body_gap_mobile": 16,
+        "item_padding_vertical": 32,
+        "item_padding_vertical_mobile": 16,
+        "item_padding_horizontal": 32,
+        "item_padding_horizontal_mobile": 16,
+        "item_radius": 16,
+        "item_border_thickness": 0,
+        "item_opacity": 1,
+        "item_shadow": false,
+        "background_color": "#f9f7f0",
+        "background_gradient": "",
+        "border_color": "#000000",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": false,
+        "item_width": 140,
+        "border_thickness": 0,
+        "lazy": true
+      }
+    },
+    "portal_catalog_YDfrQi": {
+      "type": "portal-catalog",
+      "disabled": true,
+      "name": "Portal catalog",
+      "settings": {
+        "heading": "Your catalog",
+        "collection": "",
+        "products_per_page": 24,
+        "section_padding": "--spacing-2xl"
+      }
+    },
+    "exit_intent_popup_RhXmDA": {
+      "type": "exit-intent-popup",
+      "disabled": true,
+      "name": "Exit intent popup",
+      "settings": {
+        "admin_label": "Exit intent popup section",
+        "heading": "Wait! Before you go 👀",
+        "description": "Would you like us to connect with you?",
+        "email_placeholder": "Enter your email",
+        "button_label": "Keep in touch",
+        "success_message": "Thanks! We will contact you shortly"
       }
     }
   },
   "order": [
-    "faqs_Lwg9Cg",
-    "main"
+    "featured_blocks_kEJTiG",
+    "main",
+    "portal_tabs_QcQP8n",
+    "catalog_cards_pb8Bbt",
+    "koz_dynamic_grid_Xgrrmb",
+    "portal_catalog_YDfrQi",
+    "exit_intent_popup_RhXmDA"
   ]
 }

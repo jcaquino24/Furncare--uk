@@ -1,0 +1,28 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "cart-print",
+      "settings": {
+        "title": "Order Summary",
+        "logo": "shopify://shop_images/Designer_2.png",
+        "logo_height": 120,
+        "pdf_logo_1": "shopify://shop_images/Designer_2.png",
+        "pdf_logo_height": 120,
+        "delivery_title": "Delivery details",
+        "pdf_label": "Save as PDF"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

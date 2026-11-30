@@ -1,0 +1,95 @@
+<div class="list-collections">
+  <div class="container">
+    {% if section.settings.title != blank %}
+      <div class="list-collections__header">
+        <h2 class="title-display">{{ section.settings.title }}</h2>
+      </div>
+    {% endif %}
+
+    <ul class="list-collections__list">
+      {% for block in section.blocks %}
+        {%- liquid
+          assign collection = block.settings.collection
+          assign card_title = block.settings.title | default: collection.title
+          assign card_image = block.settings.image | default: collection.image
+          assign card_url = block.settings.link | default: collection.url
+          assign is_portal_private_collection = false
+          for private_collection in settings.portal_private_collections
+            if block.settings.collection != blank
+              if block.settings.collection.id == private_collection.id
+                assign is_portal_private_collection = true
+                break
+              endif
+            endif
+            if card_url == private_collection.url
+              assign is_portal_private_collection = true
+              break
+            endif
+          endfor
+        -%}
+        {%- unless is_portal_private_collection -%}
+          <li class="list-collections__item" {{ block.shopify_attributes }}>
+            {% render 'content-block',
+              blocks_size: 4,
+              title: card_title,
+              image: card_image,
+              url: card_url
+            %}
+          </li>
+        {%- endunless -%}
+      {% endfor %}
+    </ul>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Catalog cards",
+  "tag": "section",
+  "class": "catalog-cards",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Catalogs"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "catalog",
+      "name": "Catalog",
+      "settings": [
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Catalog link",
+          "info": "Page opened when the card is clicked, e.g. a page using the portal catalog template."
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection (optional)",
+          "info": "Fallback for title, image and link if left empty above."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Catalog cards",
+      "blocks": [{ "type": "catalog" }, { "type": "catalog" }]
+    }
+  ]
+}
+{% endschema %}

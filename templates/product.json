@@ -12,6 +12,142 @@
     "main": {
       "type": "product",
       "blocks": {
+        "badges_pi0001": {
+          "type": "badges",
+          "settings": {
+            "font_size": 0,
+            "font_size_mobile": 0,
+            "font_family_choice": "theme",
+            "font_weight": "theme",
+            "font_style": "theme",
+            "use_custom_spacing": false,
+            "margin_top": 0,
+            "margin_right": 0,
+            "margin_bottom": 0,
+            "margin_left": 0,
+            "padding_top": 0,
+            "padding_right": 0,
+            "padding_bottom": 0,
+            "padding_left": 0
+          }
+        },
+        "sku_pi0002": {
+          "type": "sku",
+          "settings": {
+            "font_size": 0,
+            "font_size_mobile": 0,
+            "font_family_choice": "theme",
+            "font_weight": "theme",
+            "font_style": "theme",
+            "use_custom_spacing": false,
+            "margin_top": 0,
+            "margin_right": 0,
+            "margin_bottom": 0,
+            "margin_left": 0,
+            "padding_top": 0,
+            "padding_right": 0,
+            "padding_bottom": 0,
+            "padding_left": 0
+          }
+        },
+        "title_pi0003": {
+          "type": "title",
+          "settings": {
+            "font_size": 35,
+            "font_size_mobile": 0,
+            "font_family_choice": "heading",
+            "font_weight": "300",
+            "font_style": "normal",
+            "use_custom_spacing": true,
+            "margin_top": 0,
+            "margin_right": 0,
+            "margin_bottom": 6,
+            "margin_left": 0,
+            "padding_top": 6,
+            "padding_right": 52,
+            "padding_bottom": 0,
+            "padding_left": 0
+          }
+        },
+        "custom_text_pi0004": {
+          "type": "custom_text",
+          "settings": {
+            "font_size": 0,
+            "font_size_mobile": 0,
+            "font_family_choice": "theme",
+            "font_weight": "theme",
+            "font_style": "theme",
+            "use_custom_spacing": false,
+            "margin_top": 0,
+            "margin_right": 0,
+            "margin_bottom": 0,
+            "margin_left": 0,
+            "padding_top": 0,
+            "padding_right": 0,
+            "padding_bottom": 0,
+            "padding_left": 0
+          }
+        },
+        "description_pi0006": {
+          "type": "description",
+          "settings": {
+            "font_size": 0,
+            "font_size_mobile": 0,
+            "font_family_choice": "theme",
+            "font_weight": "theme",
+            "font_style": "theme",
+            "use_custom_spacing": false,
+            "margin_top": 0,
+            "margin_right": 0,
+            "margin_bottom": 0,
+            "margin_left": 0,
+            "padding_top": 0,
+            "padding_right": 0,
+            "padding_bottom": 0,
+            "padding_left": 0
+          }
+        },
+        "price_pi0005": {
+          "type": "price",
+          "settings": {
+            "show_vat_badge": true,
+            "show_free_sample_label": true,
+            "font_size": 0,
+            "font_size_mobile": 0,
+            "font_family_choice": "theme",
+            "font_weight": "theme",
+            "font_style": "theme",
+            "use_custom_spacing": true,
+            "margin_top": 0,
+            "margin_right": 0,
+            "margin_bottom": 0,
+            "margin_left": 0,
+            "padding_top": 10,
+            "padding_right": 0,
+            "padding_bottom": 10,
+            "padding_left": 0
+          }
+        },
+        "swatch_information_pi0007": {
+          "type": "swatch_information",
+          "settings": {
+            "text": "<p>Experience the quality and texture of our finishes before you decide. Order a free sample swatch today and find the perfect match for your space with confidence.</p>",
+            "font_size": 0,
+            "font_size_mobile": 0,
+            "font_family_choice": "theme",
+            "font_weight": "theme",
+            "font_style": "theme",
+            "use_custom_spacing": false,
+            "margin_top": 0,
+            "margin_right": 0,
+            "margin_bottom": 0,
+            "margin_left": 0,
+            "padding_top": 0,
+            "padding_right": 0,
+            "padding_bottom": 0,
+            "padding_left": 0
+          }
+        },
         "variant_selector_fzAgh3": {
           "type": "variant_selector",
           "settings": {
@@ -671,6 +807,13 @@
         }
       },
       "block_order": [
+        "badges_pi0001",
+        "sku_pi0002",
+        "title_pi0003",
+        "custom_text_pi0004",
+        "description_pi0006",
+        "price_pi0005",
+        "swatch_information_pi0007",
         "variant_selector_fzAgh3",
         "cross_sell_nQKcQ6",
         "cross_sell_9jQAdq",
@@ -680,19 +823,21 @@
         "cross_sell_fVLhCR"
       ],
       "settings": {
+        "use_text_blocks": true,
         "show_sku": true,
         "show_vat_badge": true,
         "show_free_sample_label": true,
         "show_price": true,
         "show_call_to_action": true,
         "show_collection_popup": true,
-        "contact_form_html": "<script src=\"https://js-eu1.hsforms.net/forms/embed/145723791.js\" defer></script> <div class=\"hs-form-frame\" data-region=\"eu1\" data-form-id=\"c81574fc-65ec-431e-845f-40d18f62a6f2\" data-portal-id=\"145723791\"></div>",
-        "contact_trigger_text": "Would you like to purchase this item? Contact us",
-        "alt_contact_trigger_text": "Would you like to purchase this item? Contact us",
-        "alt_contact_form_tags": "Bespoke",
-        "alt_contact_form_html": "<script src=\"https://js-eu1.hsforms.net/forms/embed/145723791.js\" defer></script> <div class=\"hs-form-frame\" data-region=\"eu1\" data-form-id=\"c81574fc-65ec-431e-845f-40d18f62a6f2\" data-portal-id=\"145723791\"></div>",
+        "contact_form_html": "<script src=\"https://js-eu1.hsforms.net/forms/embed/145723791.js\" defer></script>\n<div class=\"hs-form-frame\" data-region=\"eu1\" data-form-id=\"09631399-dabb-4b06-95ad-b7723e4d52c2\" data-portal-id=\"145723791\"></div>\nContact Us form",
+        "contact_trigger_text": "Need help? Contact us",
+        "alt_contact_trigger_text": "submit a quick enquiry for this product",
+        "alt_contact_form_tags": "Bespoke,bespoke",
+        "alt_contact_form_html": "<script src=\"https://js-eu1.hsforms.net/forms/embed/145723791.js\" defer></script>\n<div class=\"hs-form-frame\" data-region=\"eu1\" data-form-id=\"23077edb-fd68-4e15-aa52-71f6dc48624a\" data-portal-id=\"145723791\"></div>",
         "lead_time_icon": "shopify://shop_images/dark-delivery-icon.svg",
         "lead_time_text": "Delivered",
+        "show_accordions": true,
         "specifications_title": "Dimensions",
         "product_swatch_information": "<p>Experience the quality and texture of our finishes before you decide. Order a free sample swatch today and find the perfect match for your space with confidence.</p>",
         "show_thumbnails": true,
@@ -701,9 +846,13 @@
         "autoplay_speed": 5,
         "arrows": true,
         "enlarge": true,
-        "show_design_services": false,
-        "design_services_text": "Interior design services",
-        "design_services_url": "",
+        "show_design_services": true,
+        "design_services_text": "Enquiring as part of a larger project?",
+        "design_services_url": "shopify://pages/about-us",
+        "show_additional_action": true,
+        "additional_action_text": "white glove delivery {{ product.metafields.custom.delivered_within.value }}",
+        "additional_action_url": "shopify://pages/delivery",
+        "additional_action_icon": "overview",
         "sustainability_content": "",
         "warranty_content": "",
         "shipping_returns_content": "",

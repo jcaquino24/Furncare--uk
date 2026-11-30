@@ -2,6 +2,21 @@
   assign support_links = section.blocks | where: 'type', 'support_link'
   assign all_menu_promotions = section.blocks | where: 'type', 'menu_promotions'
   assign is_transparent = false
+  assign header_menu_handle = section.settings.menu
+  assign left_menu_handle = section.settings.menu
+  assign portal_company_names = settings.portal_company_name | default: 'Furncare Test' | split: ','
+  assign current_company_name = customer.current_company.name | downcase | strip
+  assign is_portal_company = false
+
+  for portal_company_name in portal_company_names
+    assign normalized_company_name = portal_company_name | downcase | strip
+    if current_company_name != blank and current_company_name == normalized_company_name
+      assign is_portal_company = true
+      assign header_menu_handle = 'portal-menu'
+      assign left_menu_handle = 'alternate-menu'
+      break
+    endif
+  endfor
 
   if template.name == 'index' and section.settings.transparent
     assign is_transparent = true
@@ -64,11 +79,10 @@
     </div>
 
     <div class="header__bottom-bar">
-      {% if section.settings.menu != blank %}
+      {% if left_menu_handle != blank %}
         {% render 'megamenu',
-          menu: linklists[section.settings.menu],
+          menu: linklists[left_menu_handle],
           all_menu_promotions: all_menu_promotions,
-          support_links: support_links,
           hide_on_mobile: true
         %}
       {% endif %}
@@ -85,6 +99,17 @@
           hide_on_mobile: true
         %}
 
+        {% if header_menu_handle == 'portal-menu' %}
+          <nav class="header__portal-nav hide-on-mobile" aria-label="Portal">
+            {% for link in linklists['portal-menu'].links %}
+              {% capture is_private_link %}{% render 'portal-private-collection-link', link: link %}{% endcapture %}
+              {% unless is_private_link contains 'private' %}
+              <a href="{{ link.url }}"{% if link.active %} aria-current="page"{% endif %}>{{ link.title }}</a>
+              {% endunless %}
+            {% endfor %}
+          </nav>
+        {% endif %}
+
         {% if settings.enable_wishlist %}
           <a class="header__action header__wishlist" href="/pages/wishlist" aria-label="Wishlist">
             {% render 'icons', icon: 'wishlist' %}
@@ -94,12 +119,13 @@
 
         <a
           class="header__action"
-          href="{% if customer %}/account{% else %}{{ routes.account_login_url }}{% endif %}"
+          href="{% if customer %}{{ routes.account_url }}{% else %}/account/login?return_to=/ {% endif %}"
           aria-label="Account"
         >
           {% render 'icons', icon: 'account' %}
         </a>
 
+        
         {% liquid
           assign upsell_product_obj = settings.cart_upsell.product
           if upsell_product_obj != blank and upsell_product_obj.value
@@ -118,6 +144,7 @@
           >
           </uwp-minicart>
         </div>
+     
       </div>
     </div>
   </div>
@@ -137,10 +164,27 @@
 </uwp-header>
 
 {% render 'mobile-menu',
-  menu: linklists[section.settings.menu],
+  menu: linklists[header_menu_handle],
   all_menu_promotions: all_menu_promotions,
   support_links: support_links
 %}
+
+{% stylesheet %}
+  .header__portal-nav {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md, 1rem);
+  }
+  .header__portal-nav a {
+    color: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .header__portal-nav a:hover,
+  .header__portal-nav a[aria-current='page'] {
+    text-decoration: underline;
+  }
+{% endstylesheet %}
 
 {% schema %}
 {

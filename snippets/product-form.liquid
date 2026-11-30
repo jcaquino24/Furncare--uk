@@ -18,9 +18,19 @@
   assign current_variant = product.selected_variant | default: product.selected_or_first_available_variant
   assign show_notify_modal = false
   assign section_id = section_id | default: 'product'
-  assign hubspot_form = product.metafields.custom.hubspot_form
+  assign hubspot_form = product.metafields.custom.hubspot_formREMOVETHISFORFORM
   assign swatch_collections = product.metafields.custom.swatch_collections.value
   assign data_sheet = product.metafields.custom.data_sheet
+  assign portal_company_names = settings.portal_company_name | default: 'Furncare Test' | split: ','
+  assign current_company_name = customer.current_company.name | downcase | strip
+  assign is_portal_company = false
+  for portal_company_name in portal_company_names
+    assign normalized_company_name = portal_company_name | downcase | strip
+    if current_company_name != blank and current_company_name == normalized_company_name
+      assign is_portal_company = true
+      break
+    endif
+  endfor
   assign show_call_to_action = true
   if section
     assign show_call_to_action = section.settings.show_call_to_action
@@ -44,7 +54,11 @@
 
 {% render 'product-swatches', product: product, section_id: section_id %}
 
-{% if swatch_collections != blank %}
+{% if swatch_collections != blank and is_portal_company %}
+  {% render 'product-collection-swatches', product: product %}
+{% endif %}
+
+{% if swatch_collections != blank and is_portal_company == false %}
   {% render 'product-collection-swatches', product: product %}
 {% if show_data_sheet %}
       <div class="{{ base_class }}__data-sheet">
@@ -64,7 +78,7 @@
     
     {% endif %}
   {% endif %}
-{% elsif hubspot_form != blank and template.suffix != 'fabric' %}
+{% elsif hubspot_form != blank and template.suffix != 'fabric' and is_portal_company == false %}
   {% if show_data_sheet %}
       <div class="{{ base_class }}__data-sheet">
         <a
@@ -82,6 +96,7 @@
     {% endif %}
 {% else %}
   {% if template.suffix != 'no-price' or template.suffix != 'fabric' %}
+    
   {%- form 'product',
     product,
     class: 'ProductForm',
@@ -90,6 +105,10 @@
   
     {%- comment -%} Hidden input for variant ID - required for add to cart {%- endcomment -%}
     <input type="hidden" name="id" value="{{ current_variant.id }}">
+
+    {% if show_call_to_action and is_portal_company and product.available %}
+      {% render 'room-number-field', section_id: section_id %}
+    {% endif %}
 
     {% if show_data_sheet %}
       <div class="{{ base_class }}__data-sheet">
@@ -124,6 +143,9 @@
         
 {% unless customer and blocked_customers contains customer_id %}
         {% if product.available %}
+          {% if is_portal_company %}
+            {% render 'add-to-quote-button' %}
+          {% else %}
           <button
             type="submit"
             class="{{ base_class }}__atc-button button button--primary button--full-width button--md"
@@ -136,6 +158,7 @@
               {% render 'icons', icon: 'cart' %}
             </span>
           </button>
+          {% endif %}
 
           {% if show_notify_modal %}
             <button
