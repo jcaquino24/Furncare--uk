@@ -14,9 +14,22 @@
 {%- liquid
   assign section_id = section_id | default: 'product'
   assign current_variant = product.selected_variant | default: product.selected_or_first_available_variant
+  assign portal_company_names = settings.portal_company_name | default: 'Furncare Test' | split: ','
+  assign current_company_name = customer.current_company.name | downcase | strip
+  assign is_portal_company = false
+  for portal_company_name in portal_company_names
+    assign normalized_company_name = portal_company_name | downcase | strip
+    if current_company_name != blank and current_company_name == normalized_company_name
+      assign is_portal_company = true
+      break
+    endif
+  endfor
 -%}
 
 <div class="product-info">
+{% if section.settings.use_text_blocks %}
+  {% render 'product-info-blocks', product: product, section: section, section_id: section_id %}
+{% else %}
   {% comment %} Badges {% endcomment %}
   {% render 'badge', product: product %}
 
@@ -68,28 +81,7 @@
     </div>
   {% endif %}
 
-  {% if product.metafields.custom.delivered_within.value != blank %}
-    <div class="delivered-within">
-    
-    {% if section.settings.lead_time_icon != blank %}
-      <div>
-
-        <img src="{{ section.settings.lead_time_icon | image_url: width: 40 }}" 
-          alt="Delivery Icon" 
-          loading="lazy"
-          width=""
-          height="" 
-        >
-
-      </div>
-    {% endif %}
-
-    <div class="eyebrow-2xs">
-      {{  section.settings.lead_time_text }} {{ product.metafields.custom.delivered_within.value }}
-    </div>
-
-    </div>
-  {% endif %}
+  
 
   {% comment %} Description {% endcomment %}
   {% if product.description != blank %}
@@ -131,8 +123,11 @@
 {%- for block in section.blocks -%}
   {%- if block.type == 'variant_selector' -%}
     {% render 'product-variant-selector', product: product, block: block %}
+  {%- elsif block.type == '@app' -%}
+    {% render block %}
   {%- endif -%}
 {%- endfor -%}
+{% endif %}
 
 {% if section.settings.show_call_to_action %}
   {% comment %} Lead time {% endcomment %}
@@ -141,7 +136,7 @@
 
 
 {%- for block in section.blocks -%}
-  {%- if block.type == 'cross_sell' -%}
+  {%- if block.type == 'cross_sell' and is_portal_company == false -%}
     {% if forloop.first %}
       <script src="{{ 'product-cross-sell.js' | asset_url }}" defer="defer"></script>
     {% endif %}
