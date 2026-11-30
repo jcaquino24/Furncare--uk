@@ -115,7 +115,9 @@
     and is_bespoke == false
     and section.settings.product_swatch_information != blank
   %}
-   
+    <div class="product-info__swatch-information body-sm body-sm--bold rte">
+      {{ section.settings.product_swatch_information }}
+    </div>
   {% endif %}
   
 {%- for block in section.blocks -%}
@@ -173,6 +175,29 @@
 
 {% endif %}
 
+{% if customer and is_portal_company == false %}  {% if customer.id == 11696191635792 or customer.id == 11063103160656 %}
+<button
+  id="mprfq-quote-{{ product.id }}"
+  product-handle="{{ product.handle }}"
+  class="mprfq-add-to-quote-button-pdp mprfq-btn-hidden"
+  type="button"
+  onclick="
+    this.disabled = true;
+    this.setAttribute('loading', 'true');
+    document.dispatchEvent(new CustomEvent('mprfq:rfq_add_product_to_quote', {
+      detail: {
+        buttonId: this.id,
+        productHandle: this.getAttribute('product-handle'),
+        variantPriceHidden: false,
+        eligibleVariantIds: []
+      }
+    }));
+  "
+>
+  Add to Quote
+</button>
+{% endif %}
+{% endif %}
 
   {% comment %} USPs {% endcomment %}
   {% render 'product-usp', product: product %}
