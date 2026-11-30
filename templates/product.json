@@ -850,7 +850,7 @@
         "design_services_text": "Enquiring as part of a larger project?",
         "design_services_url": "shopify://pages/about-us",
         "show_additional_action": true,
-        "additional_action_text": "white glove delivery within 6-8 weeks",
+        "additional_action_text": "white glove delivery {{ product.metafields.custom.delivered_within.value }}",
         "additional_action_url": "shopify://pages/delivery",
         "additional_action_icon": "overview",
         "sustainability_content": "",
