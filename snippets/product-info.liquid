@@ -66,6 +66,20 @@
   {% endif %}
 </div>
 
+  {% comment %} Price {% endcomment %}
+  {%- assign has_swatch_collections = product.metafields.custom.swatch_collections.value -%}
+  {% if section.settings.show_price %}
+    <div data-product-price>
+      {% render 'price',
+        product: product,
+        use_variant: true,
+        show_compare_at_price: true,
+        show_vat_badge: section.settings.show_vat_badge,
+        show_free_sample_label: section.settings.show_free_sample_label,
+        force_from_price: has_swatch_collections
+      %}
+    </div>
+  {% endif %}
 
   
 
