@@ -110,7 +110,7 @@
       },
       "1956716335153262577": {
         "type": "shopify://apps/quotes-guru-rfq/blocks/app_config/c0f70336-c24d-4c0b-b5cb-0972b425a28d",
-        "disabled": true,
+        "disabled": false,
         "settings": {
           "wfqPageBuilder": "none",
           "home-page": false,
