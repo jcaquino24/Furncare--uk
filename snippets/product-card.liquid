@@ -72,8 +72,6 @@
   assign portal_company_names = settings.portal_company_name | default: 'Furncare Test' | split: ','
   assign current_company_name = customer.current_company.name | downcase | strip
   assign is_portal_company = false
-  assign is_portal_private_product = false
-  assign portal_private_product_tag = settings.portal_private_product_tag | downcase | strip
   for portal_company_name in portal_company_names
     assign normalized_company_name = portal_company_name | downcase | strip
     if current_company_name != blank and current_company_name == normalized_company_name
@@ -82,15 +80,6 @@
       break
     endif
   endfor
-  if portal_private_product_tag != blank
-    for product_tag in product.tags
-      assign normalized_product_tag = product_tag | downcase | strip
-      if normalized_product_tag == portal_private_product_tag
-        assign is_portal_private_product = true
-        break
-      endif
-    endfor
-  endif
   assign quickshop_enabled = quickshop_enabled | default: false, allow_false: true
   assign quickshop_button_text = quickshop_button_text | default: 'product_card.quick_shop' | t
 
@@ -190,10 +179,6 @@
     {% endif %}
   {% endif %}
 {% endcapture %}
-
-{% if is_portal_private_product and is_portal_company == false %}
-  {% assign product = blank %}
-{% endif %}
 
 {% if is_loading %}
   <div

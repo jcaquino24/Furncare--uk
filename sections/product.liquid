@@ -32,17 +32,6 @@
       endif
     endfor
   endif
-
-  assign portal_private_product_tag = settings.portal_private_product_tag | downcase | strip
-  if portal_private_product_tag != blank
-    for product_tag in product.tags
-      assign normalized_product_tag = product_tag | downcase | strip
-      if normalized_product_tag == portal_private_product_tag
-        assign is_portal_private_product = true
-        break
-      endif
-    endfor
-  endif
 -%}
 
 {% if is_portal_private_product and is_portal_company == false %}
