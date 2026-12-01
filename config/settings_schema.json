@@ -85,6 +85,12 @@
         "info": "Collections to exclude from public collection listings and navigation. Configure Shopify B2B catalogs separately to enforce access."
       },
       {
+        "type": "text",
+        "id": "portal_private_product_tag",
+        "label": "Portal-only product tag",
+        "info": "Products with this exact tag are hidden from non-portal customers and allowed for portal companies. Leave blank to disable."
+      },
+      {
         "type": "checkbox",
         "id": "hide_portal_header_footer",
         "label": "Hide header and footer for portal company",
