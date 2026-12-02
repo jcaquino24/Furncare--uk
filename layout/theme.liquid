@@ -168,38 +168,15 @@
   <header class="portal-brand-header">
     <div class="portal-brand-header__side" aria-hidden="true"></div>
 
-    <div class="portal-brand-header__logos">
-      <a class="portal-brand-header__link" href="{{ routes.root_url }}" aria-label="Furncare home">
-        {{ images['icon-logo.svg'] | image_url: width: 400 | image_tag: class: 'portal-brand-header__logo portal-brand-header__logo--furncare', alt: 'Furncare' }}
-      </a>
-      {{ images['careuk.png'] | image_url: width: 400 | image_tag: class: 'portal-brand-header__logo portal-brand-header__logo--partner', alt: 'Care UK' }}
-    </div>
+        <div class="portal-brand-header__logos">
+          <a class="portal-brand-header__link" href="{{ routes.root_url }}" aria-label="Furncare home">
+            {{ images['Furncare_logo.png'] | image_url: width: 400 | image_tag: class: 'portal-brand-header__logo portal-brand-header__logo--furncare', alt: 'Furncare' }}
+          </a>
+        </div>
+
 
     <div class="portal-brand-header__side portal-brand-header__side--end">
-      <a
-        class="portal-brand-header__quote eyebrow-2xs"
-        href="{{ routes.cart_url }}?view=print"
-        aria-label="View quote basket"
-      >
-        <svg
-  class="portal-brand-header__basket-icon"
-  xmlns="http://www.w3.org/2000/svg"
-  viewBox="0 0 24 24"
-  width="24"
-  height="24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1.5"
-  stroke-linecap="round"
-  stroke-linejoin="round"
-  aria-hidden="true"
-  focusable="false"
->
-  <path d="M5 10h14l-1.5 8a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2L5 10z"/>
-  <path d="M9 10l3-5 3 5"/>
-</svg>
-        <span>Quote basket</span>
-      </a>
+      <div id="wfq-custombasket-icon"></div>
     </div>
   </header>
   <style>
