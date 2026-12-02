@@ -175,13 +175,6 @@
             "button_label": "",
             "button_link": ""
           }
-        },
-        "link_p8mLnL": {
-          "type": "link",
-          "settings": {
-            "title": "Quote Basket",
-            "link": "/cart?view=print"
-          }
         }
       },
       "block_order": [
@@ -192,8 +185,7 @@
         "catalog_node_m3X8Gd",
         "catalog_node_ijP84x",
         "products_ebH7qW",
-        "contact_TPcLmM",
-        "link_p8mLnL"
+        "contact_TPcLmM"
       ],
       "name": "Portal tabs",
       "settings": {
