@@ -100,7 +100,7 @@
       </style>
     {% endif %}
 
-{% comment %}
+
     {% if hide_portal_chrome %}
       <nav class="portal-quote-navigation" aria-label="Portal actions">
         <a href="{{ routes.cart_url }}?view=print" aria-label="Quote basket" title="Quote basket">
@@ -114,7 +114,7 @@
         .portal-quote-navigation a:hover { text-decoration: underline; }
       </style>
     {% endif %}
-{% endcomment %}
+
 
     {% unless hide_portal_chrome %}
       {% render 'search-modal' %}
