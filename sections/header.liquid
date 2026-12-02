@@ -104,7 +104,14 @@
             {% for link in linklists['portal-menu'].links %}
               {% capture is_private_link %}{% render 'portal-private-collection-link', link: link %}{% endcapture %}
               {% unless is_private_link contains 'private' %}
-              <a href="{{ link.url }}"{% if link.active %} aria-current="page"{% endif %}>{{ link.title }}</a>
+                <a
+                  href="{{ link.url }}"
+                  {% if link.active %}
+                    aria-current="page"
+                  {% endif %}
+                >
+                  {{- link.title -}}
+                </a>
               {% endunless %}
             {% endfor %}
           </nav>
@@ -125,7 +132,6 @@
           {% render 'icons', icon: 'account' %}
         </a>
 
-        
         {% liquid
           assign upsell_product_obj = settings.cart_upsell.product
           if upsell_product_obj != blank and upsell_product_obj.value
@@ -144,7 +150,9 @@
           >
           </uwp-minicart>
         </div>
-     
+
+        {% comment %} QUOTES GURU HEADER ICON {% endcomment %}
+        <span class="wfq-custom-header-icon-box"></span>
       </div>
     </div>
   </div>
@@ -294,12 +302,11 @@
 }
 {% endschema %}
 {% comment %}
+  This file has been rewritten to preserve the original behavior.
 
-This file has been rewritten to preserve the original behavior.
-
----
-Changes:
-- from: "  if [request.page_type].metafields.custom.transparent_header == true"
-  to: "  if self[request.page_type].metafields.custom.transparent_header == true"
-  position: 302..375
+  ---
+  Changes:
+  - from: "  if [request.page_type].metafields.custom.transparent_header == true"
+    to: "  if self[request.page_type].metafields.custom.transparent_header == true"
+    position: 302..375
 {% endcomment %}
