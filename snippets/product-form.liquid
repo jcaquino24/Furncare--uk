@@ -145,7 +145,8 @@
 
         {% if product.available %}
           {% if is_portal_company %}
-            {% render 'add-to-quote-button' %}
+           
+<div class="wfq-quotes-icon" product-id="{{ product.id }}" product-handle="{{ product.handle }}"></div>
           {% else %}
           <button
             type="submit"
