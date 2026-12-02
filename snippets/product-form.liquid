@@ -146,6 +146,12 @@
         {% if product.available %}
           {% if is_portal_company %}
           <div class="wfq-quotes-button" product-id="{{ product.id }}" product-handle="{{ product.handle }}"></div>
+
+          {% style %}
+            .wfq-quotes-button {
+              margin-top:0;
+            }
+          {% endstyle %}
           {% else %}
           <button
             type="submit"
