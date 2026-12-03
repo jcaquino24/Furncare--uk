@@ -27,10 +27,26 @@
   <h2 class="portal-tabs__results-title">{{ collection.title }}</h2>
 
   {%- if collection.products.size > 0 -%}
-    <div class="portal-tabs__products">
-      {%- for product in collection.products limit: 48 -%}
-        {% render 'product-card', product: product, loading: 'lazy' %}
-      {%- endfor -%}
+    <div data-portal-product-filter>
+      <div class="portal-tabs__filters" data-portal-filter-controls hidden>
+        <label class="portal-tabs__filter-field">
+          <span>Search products</span>
+          <input type="search" data-portal-filter-search autocomplete="off">
+        </label>
+        <label class="portal-tabs__filter-field">
+          <span>Product type</span>
+          <select data-portal-filter-type><option value="">All types</option></select>
+        </label>
+      </div>
+      <p class="portal-tabs__filter-count" data-portal-filter-count role="status" aria-live="polite" hidden></p>
+      <div class="portal-tabs__products">
+        {%- for product in collection.products limit: 48 -%}
+          {%- capture product_card -%}{% render 'product-card', product: product, loading: 'lazy' %}{%- endcapture -%}
+          {%- if product_card != blank -%}
+            <div data-portal-filter-item data-product-title="{{ product.title | escape }}" data-product-type="{{ product.type | escape }}">{{ product_card }}</div>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
     </div>
   {%- else -%}
     <p>No products available.</p>

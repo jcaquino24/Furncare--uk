@@ -20,7 +20,6 @@
         {%- endif -%}
       {%- endfor -%}
 
-    <div class="portal-tabs__navigation">
     <ul class="portal-tabs__list" role="tablist" aria-label="{{ section.settings.heading | escape }}">
       {%- for block in section.blocks -%}
         {%- if block.type == 'catalog_node' -%}
@@ -49,11 +48,6 @@
         </li>
       {%- endfor -%}
     </ul>
-      <label class="portal-tabs__product-search">
-        <span class="visually-hidden">Search products</span>
-        <input type="search" placeholder="Search products" data-portal-product-search autocomplete="off">
-      </label>
-    </div>
 
     {%- for block in section.blocks -%}
       {%- if block.type == 'link' -%}
@@ -275,10 +269,26 @@
           {%- when 'products' -%}
             {%- assign panel_collection = block.settings.collection | default: collections.all -%}
             {%- if panel_collection.products.size > 0 -%}
-              <div class="portal-tabs__products" style="--products-columns-desktop: {{ section.settings.products_columns_desktop }}; --products-columns-mobile: {{ section.settings.products_columns_mobile }}">
-                {%- for product in panel_collection.products limit: block.settings.product_limit -%}
-                  {% render 'product-card', product: product, loading: 'lazy' %}
-                {%- endfor -%}
+              <div data-portal-product-filter>
+                <div class="portal-tabs__filters" data-portal-filter-controls hidden>
+                  <label class="portal-tabs__filter-field">
+                    <span>Search products</span>
+                    <input type="search" data-portal-filter-search autocomplete="off">
+                  </label>
+                  <label class="portal-tabs__filter-field">
+                    <span>Product type</span>
+                    <select data-portal-filter-type><option value="">All types</option></select>
+                  </label>
+                </div>
+                <p class="portal-tabs__filter-count" data-portal-filter-count role="status" aria-live="polite" hidden></p>
+                <div class="portal-tabs__products" style="--products-columns-desktop: {{ section.settings.products_columns_desktop }}; --products-columns-mobile: {{ section.settings.products_columns_mobile }}">
+                  {%- for product in panel_collection.products limit: block.settings.product_limit -%}
+                    {%- capture product_card -%}{% render 'product-card', product: product, loading: 'lazy' %}{%- endcapture -%}
+                    {%- if product_card != blank -%}
+                      <div data-portal-filter-item data-product-title="{{ product.title | escape }}" data-product-type="{{ product.type | escape }}">{{ product_card }}</div>
+                    {%- endif -%}
+                  {%- endfor -%}
+                </div>
               </div>
             {%- else -%}
               <p>No products available.</p>
@@ -328,33 +338,48 @@
     // Catalog card: load that collection's products into the same panel.
     var catalogCache = {};
 
-    function filterProducts(root) {
-      var search = root.querySelector('[data-portal-product-search]');
-      if (!search) return;
-      var query = search.value.trim().toLocaleLowerCase();
-      root.querySelectorAll('.portal-tabs__products').forEach(function (grid) {
-        var matches = 0;
-        grid.querySelectorAll('.product-card').forEach(function (card) {
-          var title = card.querySelector('.product-card__title');
-          card.hidden = !!query && (!title || !title.textContent.toLocaleLowerCase().includes(query));
-          if (!card.hidden) matches += 1;
+    function updateProductFilter(container) {
+      var search = container.querySelector('[data-portal-filter-search]').value.trim().toLocaleLowerCase();
+      var type = container.querySelector('[data-portal-filter-type]').value;
+      var count = 0;
+      var items = container.querySelectorAll('[data-portal-filter-item]');
+      items.forEach(function (item) {
+        var matches = item.getAttribute('data-product-title').toLocaleLowerCase().includes(search) &&
+          (!type || item.getAttribute('data-product-type').trim() === type);
+        item.hidden = !matches;
+        if (matches) count += 1;
+      });
+      var status = container.querySelector('[data-portal-filter-count]');
+      status.textContent = count + (count === 1 ? ' product' : ' products');
+      status.hidden = false;
+    }
+
+    function initProductFilters(root) {
+      root.querySelectorAll('[data-portal-product-filter]').forEach(function (container) {
+        if (container.dataset.portalFilterReady) return;
+        container.dataset.portalFilterReady = 'true';
+        var select = container.querySelector('[data-portal-filter-type]');
+        var types = [];
+        container.querySelectorAll('[data-portal-filter-item]').forEach(function (item) {
+          var type = item.getAttribute('data-product-type').trim();
+          if (type && types.indexOf(type) === -1) types.push(type);
         });
-        var status = grid.nextElementSibling;
-        if (!status || !status.hasAttribute('data-portal-search-empty')) {
-          status = document.createElement('p');
-          status.setAttribute('data-portal-search-empty', '');
-          status.setAttribute('role', 'status');
-          status.textContent = 'No products found.';
-          grid.insertAdjacentElement('afterend', status);
-        }
-        status.hidden = !query || matches > 0;
+        types.sort(function (first, second) { return first.localeCompare(second); });
+        types.forEach(function (type) {
+          var option = document.createElement('option');
+          option.value = type;
+          option.textContent = type;
+          select.appendChild(option);
+        });
+        container.querySelector('[data-portal-filter-controls]').hidden = false;
+        updateProductFilter(container);
       });
     }
 
     document.addEventListener('input', function (event) {
-      if (!event.target.matches('[data-portal-product-search]')) return;
-      var root = event.target.closest('[data-portal-tabs]');
-      if (root) filterProducts(root);
+      if (!event.target.matches('[data-portal-filter-search], [data-portal-filter-type]')) return;
+      var container = event.target.closest('[data-portal-product-filter]');
+      if (container) updateProductFilter(container);
     });
 
     function showCatalogList(panel) {
@@ -503,8 +528,7 @@
 
       request.then(function (html) {
         body.innerHTML = html;
-        var root = body.closest('[data-portal-tabs]');
-        if (root) filterProducts(root);
+        initProductFilters(body);
       }).catch(function (error) {
         delete catalogCache[url];
         body.textContent = '';
@@ -597,6 +621,7 @@
 
     function initAll() {
       document.querySelectorAll('[data-portal-tabs]').forEach(fromHash);
+      initProductFilters(document);
     }
     document.addEventListener('DOMContentLoaded', initAll);
     document.addEventListener('shopify:section:load', initAll);
@@ -611,45 +636,14 @@
     max-width: 1400px;
     margin: 0 auto;
   }
-  .portal-tabs__navigation {
-    display: flex;
-    align-items: center;
-    gap: var(--spacing-md, 16px);
-    margin: var(--spacing-xl, 2rem) 0 var(--spacing-2xl, 3rem);
-    border-bottom: 1px solid var(--color-border-secondary, #e5e5e5);
-  }
   .portal-tabs__list {
     display: flex;
     align-items: stretch;
-    flex: 1 1 auto;
-    min-width: 0;
-    overflow-x: auto;
     gap: var(--spacing-2xs, 8px);
-    margin: 0;
+    margin: var(--spacing-xl, 2rem) 0 var(--spacing-2xl, 3rem);
     padding: 0;
     list-style: none;
-  }
-  .portal-tabs__product-search {
-    flex: 0 1 240px;
-    min-width: 160px;
-  }
-  .portal-tabs__product-search input {
-    width: 100%;
-    min-height: 40px;
-    padding: 8px 12px;
-    border: 1px solid var(--color-border-secondary, #d0d0d0);
-    background: var(--color-surface-primary, #fff);
-    color: inherit;
-    font: inherit;
-  }
-  .portal-tabs__product-search input:focus-visible {
-    outline: 2px solid currentcolor;
-    outline-offset: 2px;
-  }
-  @media (max-width: 767px) {
-    .portal-tabs__navigation { flex-wrap: wrap; padding-bottom: 12px; }
-    .portal-tabs__list { flex-basis: 100%; }
-    .portal-tabs__product-search { margin-left: auto; }
+    border-bottom: 1px solid var(--color-border-secondary, #e5e5e5);
   }
   .portal-tabs__list li {
     flex: 0 0 auto;
@@ -842,6 +836,36 @@
     display: grid;
     grid-template-columns: repeat(var(--products-columns-desktop, 4), minmax(0, 1fr));
     gap: var(--spacing-lg, 1.5rem);
+  }
+  .portal-tabs__filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-md, 16px);
+    margin-bottom: var(--spacing-sm, 12px);
+  }
+  .portal-tabs__filter-field {
+    display: grid;
+    gap: 6px;
+    flex: 1 1 200px;
+    max-width: 320px;
+    font-size: 14px;
+  }
+  .portal-tabs__filter-field input,
+  .portal-tabs__filter-field select {
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1px solid var(--color-border-secondary, #d0d0d0);
+    background: var(--color-surface-primary, #fff);
+    color: inherit;
+    font: inherit;
+  }
+  .portal-tabs__filter-count {
+    margin: 0 0 var(--spacing-md, 16px);
+    font-size: 14px;
+  }
+  @media (max-width: 480px) {
+    .portal-tabs__filter-field { max-width: none; }
   }
   .portal-tabs__contact {
     display: flex;
