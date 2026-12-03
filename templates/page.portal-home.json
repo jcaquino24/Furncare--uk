@@ -165,8 +165,10 @@
             "catalog_id": "",
             "parent_id": "",
             "title": "Disposal Service",
-            "link_url": "shopify://collections/disposal",
-            "collections": []
+            "link_url": "",
+            "collections": [
+              "disposal"
+            ]
           }
         },
         "products_ebH7qW": {
