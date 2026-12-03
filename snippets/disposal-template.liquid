@@ -59,9 +59,10 @@
       class="quantity-selector__input eyebrow-md"
       type="number"
       name="quantity"
-      step="{{ step | default: 1 }}"
-      min="{{ min | default: 1 }}"
-      value="{{ value }}"
+      class="collection-manual__qty"
+      step="1"
+      min="1"
+      value="1"
       readonly
       js-quantity-selector="input"
       {% if item %}
