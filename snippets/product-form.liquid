@@ -119,15 +119,14 @@
         <div class="product-delivered-within">
           <label for="delivered-within-{{ product.id }}">Delivered within</label>
           <input
-            type="text"
+            type="hidden"
             id="delivered-within-{{ product.id }}"
             name="properties[Delivered within]"
             value="{{ delivered_within | escape }}"
-            readonly
           >
         </div>
       {%- endif -%}
-      
+
     {% endif %}
 
     {% if show_data_sheet %}
