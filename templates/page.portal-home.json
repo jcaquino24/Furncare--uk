@@ -159,6 +159,16 @@
             "collections": []
           }
         },
+        "catalog_node_UKjEad": {
+          "type": "catalog_node",
+          "settings": {
+            "catalog_id": "",
+            "parent_id": "",
+            "title": "Disposal Service",
+            "link_url": "shopify://collections/disposal",
+            "collections": []
+          }
+        },
         "products_ebH7qW": {
           "type": "products",
           "settings": {
@@ -175,6 +185,13 @@
             "button_label": "",
             "button_link": ""
           }
+        },
+        "link_W6qyEL": {
+          "type": "link",
+          "settings": {
+            "title": "My Quotes",
+            "link": "https://www.furncare.co.uk/apps/wf-quotes?pageType=customerPortal"
+          }
         }
       },
       "block_order": [
@@ -184,8 +201,10 @@
         "catalog_node_EkRQLy",
         "catalog_node_m3X8Gd",
         "catalog_node_ijP84x",
+        "catalog_node_UKjEad",
         "products_ebH7qW",
-        "contact_TPcLmM"
+        "contact_TPcLmM",
+        "link_W6qyEL"
       ],
       "name": "Portal tabs",
       "settings": {
