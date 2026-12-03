@@ -55,13 +55,34 @@
           </div>
 
           <input
-            type="number"
-            name="quantity"
-            class="collection-manual__qty"
-            value="1"
-            min="1"
-            aria-label="Quantity for {{ product.title | escape }}"
-          >
+      id="{{ id }}"
+      class="quantity-selector__input eyebrow-md"
+      type="number"
+      name="quantity"
+      step="{{ step | default: 1 }}"
+      min="{{ min | default: 1 }}"
+      value="{{ value }}"
+      readonly
+      js-quantity-selector="input"
+      {% if item %}
+        data-id="{{ item.variant_id }}"
+        {% if item.variant.inventory_quantity %}
+          max="{{ item.variant.inventory_quantity }}"
+        {% endif %}
+      {% elsif variant %}
+        data-variant-id="{{ variant.id }}"
+        {% if variant.inventory_management and variant.inventory_quantity %}
+          max="{{ variant.inventory_quantity }}"
+          data-inventory="{{ variant.inventory_quantity }}"
+        {% endif %}
+      {% endif %}
+      {% if max %}
+        max="{{ max }}"
+      {% endif %}
+      {% if is_disabled %}
+        disabled
+      {% endif %}
+    >
 
           <div
             class="wfq-quotes-button"
