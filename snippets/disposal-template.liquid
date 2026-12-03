@@ -63,6 +63,17 @@
   aria-label="Quantity for {{ product.title | escape }}"
 >
 
+        <div class="product-delivered-within">
+          <input
+            type="hidden"
+            id="delivered-within-{{ product.id }}"
+            name="properties[Delivered within]"
+            value="{{ delivered_within | escape }}"
+          >
+        </div>
+  
+
+
           <div
             class="wfq-quotes-button"
             product-id="{{ product.id }}"
