@@ -31,7 +31,7 @@
         "collection_popup_3PDAfg": {
           "type": "collection_popup",
           "settings": {
-            "collection": "create-your-perfect-origins-look-copy",
+            "collection": "create-your-perfect-origins-look-crosshatch",
             "button_text": "Browse Handle Options",
             "button_subtext": "",
             "button_border": "1px solid #d9d9d9",
@@ -50,6 +50,7 @@
         "collection_popup_3PDAfg"
       ],
       "settings": {
+        "use_text_blocks": false,
         "show_sku": true,
         "show_vat_badge": true,
         "show_free_sample_label": true,
@@ -63,6 +64,7 @@
         "alt_contact_form_html": "",
         "lead_time_icon": "shopify://shop_images/dark-delivery-icon.svg",
         "lead_time_text": "Delivered",
+        "show_accordions": true,
         "specifications_title": "Specifications",
         "product_swatch_information": "",
         "show_thumbnails": true,
@@ -74,6 +76,10 @@
         "show_design_services": false,
         "design_services_text": "Interior design services",
         "design_services_url": "",
+        "show_additional_action": false,
+        "additional_action_text": "Enquiring as part of a larger project? Get in touch",
+        "additional_action_url": "",
+        "additional_action_icon": "address-book",
         "sustainability_content": "",
         "warranty_content": "",
         "shipping_returns_content": "",
