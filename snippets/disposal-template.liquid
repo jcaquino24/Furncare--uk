@@ -28,6 +28,11 @@
       .collection-manual__item { grid-template-columns: 56px 1fr; }
       .collection-manual__qty, .collection-manual__item .wfq-quotes-button { grid-column: 2; }
     }
+
+
+    .wfq-main-Modal-form:has(.wfq-header-steps .wfq-step-button:last-child.wfq-active-tab) .collection-manual {
+  display: none !important;
+}
   </style>
 
   <template id="disposal-collection-template">
