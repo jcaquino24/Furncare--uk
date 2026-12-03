@@ -110,6 +110,24 @@
 
     {% if show_call_to_action and is_portal_company and product.available %}
       {% render 'room-number-field', section_id: section_id %}
+
+
+
+      {%- assign delivered_within = product.selected_or_first_available_variant.metafields.custom.delivered_within.value | default: product.metafields.custom.delivered_within.value -%}
+
+      {%- if delivered_within != blank -%}
+        <div class="product-delivered-within">
+          <label for="delivered-within-{{ product.id }}">Delivered within</label>
+          <input
+            type="text"
+            id="delivered-within-{{ product.id }}"
+            name="properties[Delivered within]"
+            value="{{ delivered_within | escape }}"
+            readonly
+          >
+        </div>
+      {%- endif -%}
+      
     {% endif %}
 
     {% if show_data_sheet %}
