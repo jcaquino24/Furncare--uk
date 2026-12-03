@@ -139,7 +139,10 @@
             "title": "Dining Room",
             "link_url": "",
             "card_image": "shopify://shop_images/Lounge_One_18_f89e957a-59d1-4b6e-8289-5e795ab0eaf4.jpg",
-            "collections": []
+            "collections": [
+              "emerald-amber-lounge-scheme",
+              "delph-blush-dining-scheme"
+            ]
           }
         },
         "catalog_node_m3X8Gd": {
