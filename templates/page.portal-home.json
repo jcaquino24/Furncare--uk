@@ -107,7 +107,7 @@
           "settings": {
             "catalog_id": "Bedroom",
             "parent_id": "",
-            "title": "Bedrooms",
+            "title": "Bedroom Schemes",
             "link_url": "",
             "card_image": "shopify://shop_images/Bedrooms_10.jpg",
             "collections": [
@@ -120,7 +120,7 @@
           "settings": {
             "catalog_id": "Lounge",
             "parent_id": "",
-            "title": "Lounge",
+            "title": "Lounge Schemes",
             "link_url": "",
             "card_image": "shopify://shop_images/Willow_Lodge_Vol_2-22.jpg",
             "collections": [
@@ -136,7 +136,7 @@
           "settings": {
             "catalog_id": "Dining Room",
             "parent_id": "",
-            "title": "Dining Room",
+            "title": "Dining Schemes",
             "link_url": "",
             "card_image": "shopify://shop_images/Lounge_One_18_f89e957a-59d1-4b6e-8289-5e795ab0eaf4.jpg",
             "collections": [
@@ -150,7 +150,7 @@
           "settings": {
             "catalog_id": "Cafe",
             "parent_id": "",
-            "title": "Cafe",
+            "title": "Café Schemes",
             "link_url": "",
             "card_image": "shopify://shop_images/Cafe_with_blinds.png",
             "collections": []
@@ -161,7 +161,7 @@
           "settings": {
             "catalog_id": "Reception",
             "parent_id": "",
-            "title": "Reception",
+            "title": "Reception Schemes",
             "link_url": "",
             "card_image": "shopify://shop_images/PREG2375.jpg",
             "collections": []
