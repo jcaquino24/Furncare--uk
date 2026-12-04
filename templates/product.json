@@ -156,70 +156,6 @@
             "display_mode": "image"
           }
         },
-        "collection_popup_hRtA83": {
-          "type": "collection_popup",
-          "settings": {
-            "collection": "{{ product.metafields.custom.collection_popup.value }}",
-            "button_text": "Browse Base Options",
-            "button_subtext": "",
-            "button_border": "1px solid #d9d9d9",
-            "button_background_color": "#fffef8",
-            "button_text_color": "#1a1a1a",
-            "button_font_size": 14,
-            "button_font_weight": "400",
-            "modal_title": "Choose Your Perfect Base",
-            "modal_description": "Explore the below options to select your perfect base for your new dining table!",
-            "products_limit": 8
-          }
-        },
-        "collection_popup_4d4e8z": {
-          "type": "collection_popup",
-          "settings": {
-            "collection": "{{ product.metafields.custom.collection_popup2.value }}",
-            "button_text": "Browse Finish Options",
-            "button_subtext": "",
-            "button_border": "1px solid #d9d9d9",
-            "button_background_color": "#fffef8",
-            "button_text_color": "#1a1a1a",
-            "button_font_size": 14,
-            "button_font_weight": "400",
-            "modal_title": "Create Your Perfect Origins Look",
-            "modal_description": "Create an Origins furniture look perfectly suited to your care environment. Choose one wood finish or colour across the entire piece for a coordinated design, or combine finishes across the top and body to create a warm, natural or distinctive two-tone look.",
-            "products_limit": 14
-          }
-        },
-        "collection_popup_gjaUeR": {
-          "type": "collection_popup",
-          "settings": {
-            "collection": "{{ product.metafields.custom.collection_popup3.value }}",
-            "button_text": "Browse Handle Options",
-            "button_subtext": "",
-            "button_border": "1px solid #d9d9d9",
-            "button_background_color": "#FFFEF8",
-            "button_text_color": "#1a1a1a",
-            "button_font_size": 14,
-            "button_font_weight": "400",
-            "modal_title": "Create Your Perfect Origins Look",
-            "modal_description": "Create an Origins look perfectly suited to your space with our crosshatch handle options. Choose the standard handle or upgrade to a black or gold finish for a more elevated, considered look across your care home furniture.",
-            "products_limit": 8
-          }
-        },
-        "collection_popup_zEEwjh": {
-          "type": "collection_popup",
-          "settings": {
-            "collection": "{{ product.metafields.custom.collection_popup4.value }}",
-            "button_text": "Browse collection",
-            "button_subtext": "View products without leaving the product page",
-            "button_border": "1px solid #d9d9d9",
-            "button_background_color": "#ffffff",
-            "button_text_color": "#1a1a1a",
-            "button_font_size": 16,
-            "button_font_weight": "700",
-            "modal_title": "Products in collection",
-            "modal_description": "Explore this collection without leaving the product page.",
-            "products_limit": 8
-          }
-        },
         "cross_sell_nQKcQ6": {
           "type": "cross_sell",
           "settings": {
@@ -879,10 +815,6 @@
         "price_pi0005",
         "swatch_information_pi0007",
         "variant_selector_fzAgh3",
-        "collection_popup_hRtA83",
-        "collection_popup_4d4e8z",
-        "collection_popup_gjaUeR",
-        "collection_popup_zEEwjh",
         "cross_sell_nQKcQ6",
         "cross_sell_9jQAdq",
         "cross_sell_ahHVxg",

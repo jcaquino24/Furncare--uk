@@ -181,9 +181,10 @@
           "settings": {
             "title": "Delivery Guide",
             "title_size": "xl",
-            "text": "This map shows details of our lead times and the areas we deliver to. For in-stock items delivery to the green highlighted areas is within 5 working days, delivery to the purple highlighted areas is within 10 working days, delivery to the red highlighted areas is within 15 working days. For any of the blue highlighted areas please contact our office on 01603 664900 for current lead times.\n\nDelivery of all non stock items is 4 – 8 weeks unless otherwise advised.",
+            "text": "This map shows details of our lead times and the areas we deliver to. \n<br> <br> For in-stock items delivery to the green highlighted areas is within 5 working days, delivery to the purple highlighted areas is within 10 working days, delivery to the red highlighted areas is within 15 working days. \n<br> <br> For any of the blue highlighted areas please contact our office on 01603 664900 for current lead times.\n<br> <br>\nDelivery of all non stock items is 4 – 8 weeks unless otherwise advised.\n<br> <br>",
             "button_style": "underline",
             "button_text": "Learn more about our delivery service",
+            "button_action": "link",
             "button_url": "shopify://pages/delivery"
           }
         }
@@ -196,6 +197,7 @@
       "settings": {
         "colour_scheme": "base-white-02",
         "section_padding": "--spacing-4xl",
+        "contact_form_html": "",
         "enable_reveal": true,
         "reveal_distance": 32,
         "reveal_duration": 760
