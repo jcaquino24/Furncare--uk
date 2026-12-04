@@ -294,6 +294,42 @@
         "content_alignment": "center"
       }
     },
+    "image_text_y6Md4d": {
+      "type": "image-text",
+      "blocks": {
+        "images_kAt46C": {
+          "type": "images",
+          "settings": {
+            "image_one": "shopify://shop_images/Furncare_Delivery_Map_October_2025.jpg"
+          }
+        },
+        "content_r9jFXM": {
+          "type": "content",
+          "settings": {
+            "title": "Delivery Guide",
+            "title_size": "xl",
+            "text": "This map shows details of our lead times and the areas we deliver to. \n<br> <br> For in-stock items delivery to the green highlighted areas is within 5 working days, delivery to the purple highlighted areas is within 10 working days, delivery to the red highlighted areas is within 15 working days. \n<br> <br> For any of the blue highlighted areas please contact our office on 01603 664900 for current lead times.\n<br> <br>\nDelivery of all non stock items is 4 – 8 weeks unless otherwise advised.\n<br> <br>",
+            "button_style": "primary",
+            "button_text": "",
+            "button_action": "link",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "images_kAt46C",
+        "content_r9jFXM"
+      ],
+      "name": "Image - Text",
+      "settings": {
+        "colour_scheme": "base-white-01",
+        "section_padding": "--spacing-2xl",
+        "contact_form_html": "",
+        "enable_reveal": true,
+        "reveal_distance": 32,
+        "reveal_duration": 760
+      }
+    },
     "furncare_about_final_cta_pPL9tA": {
       "type": "furncare-about-final-cta",
       "name": "Furncare final CTA",
@@ -339,9 +375,9 @@
         "eyebrow_letter_spacing": 22,
         "eyebrow_transform": "uppercase",
         "eyebrow_margin_bottom": 16,
-        "text_color": "#F9F7F0",
-        "heading_color": "#F9F7F0",
-        "copy_color": "#F9F7F0",
+        "text_color": "#f9f7f0",
+        "heading_color": "#f9f7f0",
+        "copy_color": "#f9f7f0",
         "eyebrow_color": "#a8a29e",
         "enable_reveal": true,
         "reveal_distance": 32,
@@ -359,19 +395,19 @@
         "button_hover_lift": 1,
         "button_hover_shadow_opacity": 12,
         "buttons_full_width_mobile": true,
-        "primary_button_bg": "#F9F7F0",
+        "primary_button_bg": "#f9f7f0",
         "primary_button_color": "#262520",
-        "primary_button_border": "#F9F7F0",
-        "primary_button_hover_bg": "#F9F7F0",
+        "primary_button_border": "#f9f7f0",
+        "primary_button_hover_bg": "#f9f7f0",
         "primary_button_hover_color": "#262520",
-        "primary_button_hover_border": "#F9F7F0",
-        "secondary_button_bg": "#F9F7F0",
+        "primary_button_hover_border": "#f9f7f0",
+        "secondary_button_bg": "#f9f7f0",
         "secondary_button_bg_opacity": 12,
-        "secondary_button_color": "#F9F7F0",
-        "secondary_button_border": "#F9F7F0",
-        "secondary_button_hover_bg": "#F9F7F0",
+        "secondary_button_color": "#f9f7f0",
+        "secondary_button_border": "#f9f7f0",
+        "secondary_button_hover_bg": "#f9f7f0",
         "secondary_button_hover_color": "#0c0a09",
-        "secondary_button_hover_border": "#F9F7F0"
+        "secondary_button_hover_border": "#f9f7f0"
       }
     }
   },
@@ -380,6 +416,7 @@
     "faqs_Lwg9Cg",
     "richtext_dJeHc6",
     "image_video_banner_RhiGDr",
+    "image_text_y6Md4d",
     "furncare_about_final_cta_pPL9tA"
   ]
 }
