@@ -160,15 +160,15 @@
           "type": "collection_popup",
           "settings": {
             "collection": "{{ product.metafields.custom.collection_popup.value }}",
-            "button_text": "Browse collection",
-            "button_subtext": "View products without leaving the product page",
+            "button_text": "Browse Base Options",
+            "button_subtext": "",
             "button_border": "1px solid #d9d9d9",
-            "button_background_color": "#ffffff",
+            "button_background_color": "#FFFEF8",
             "button_text_color": "#1a1a1a",
-            "button_font_size": 16,
-            "button_font_weight": "700",
-            "modal_title": "Products in collection",
-            "modal_description": "Explore this collection without leaving the product page.",
+            "button_font_size": 14,
+            "button_font_weight": "400",
+            "modal_title": "Choose Your Perfect Base",
+            "modal_description": "Explore the below options to select your perfect base for your new dining table!",
             "products_limit": 8
           }
         },
