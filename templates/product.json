@@ -188,6 +188,22 @@
             "products_limit": 14
           }
         },
+        "collection_popup_gjaUeR": {
+          "type": "collection_popup",
+          "settings": {
+            "collection": "{{ product.metafields.custom.collection_popup3.value }}",
+            "button_text": "Browse collection",
+            "button_subtext": "View products without leaving the product page",
+            "button_border": "1px solid #d9d9d9",
+            "button_background_color": "#ffffff",
+            "button_text_color": "#1a1a1a",
+            "button_font_size": 16,
+            "button_font_weight": "700",
+            "modal_title": "Products in collection",
+            "modal_description": "Explore this collection without leaving the product page.",
+            "products_limit": 8
+          }
+        },
         "cross_sell_nQKcQ6": {
           "type": "cross_sell",
           "settings": {
@@ -849,6 +865,7 @@
         "variant_selector_fzAgh3",
         "collection_popup_hRtA83",
         "collection_popup_4d4e8z",
+        "collection_popup_gjaUeR",
         "cross_sell_nQKcQ6",
         "cross_sell_9jQAdq",
         "cross_sell_ahHVxg",
