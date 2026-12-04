@@ -174,24 +174,22 @@
         },
         "collection_popup_4d4e8z": {
           "type": "collection_popup",
-          "disabled": true,
           "settings": {
             "collection": "{{ product.metafields.custom.collection_popup2.value }}",
-            "button_text": "Browse collection",
-            "button_subtext": "View products without leaving the product page",
+            "button_text": "Browse Finish Options",
+            "button_subtext": "",
             "button_border": "1px solid #d9d9d9",
-            "button_background_color": "#ffffff",
+            "button_background_color": "#FFFEF8",
             "button_text_color": "#1a1a1a",
-            "button_font_size": 16,
-            "button_font_weight": "700",
-            "modal_title": "Products in collection",
-            "modal_description": "Explore this collection without leaving the product page.",
-            "products_limit": 8
+            "button_font_size": 14,
+            "button_font_weight": "400",
+            "modal_title": "Create Your Perfect Origins Look",
+            "modal_description": "Create an Origins furniture look perfectly suited to your care environment. Choose one wood finish or colour across the entire piece for a coordinated design, or combine finishes across the top and body to create a warm, natural or distinctive two-tone look.",
+            "products_limit": 14
           }
         },
         "collection_popup_WqN6tN": {
           "type": "collection_popup",
-          "disabled": true,
           "settings": {
             "collection": "{{ product.metafields.custom.collection_popup3.value }}",
             "button_text": "Browse collection",
@@ -208,7 +206,6 @@
         },
         "collection_popup_UVtfbz": {
           "type": "collection_popup",
-          "disabled": true,
           "settings": {
             "collection": "{{ product.metafields.custom.collection_popup4.value }}",
             "button_text": "Browse collection",
