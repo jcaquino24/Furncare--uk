@@ -12,6 +12,150 @@
     "main": {
       "type": "product",
       "blocks": {
+        "badges_LCRwxy": {
+          "type": "badges",
+          "settings": {
+            "font_size": 0,
+            "font_size_mobile": 0,
+            "font_family_choice": "theme",
+            "font_weight": "theme",
+            "font_style": "theme",
+            "use_custom_spacing": false,
+            "margin_top": 0,
+            "margin_right": 0,
+            "margin_bottom": 0,
+            "margin_left": 0,
+            "padding_top": 0,
+            "padding_right": 0,
+            "padding_bottom": 0,
+            "padding_left": 0
+          }
+        },
+        "sku_exHAcg": {
+          "type": "sku",
+          "settings": {
+            "font_size": 0,
+            "font_size_mobile": 0,
+            "font_family_choice": "theme",
+            "font_weight": "theme",
+            "font_style": "theme",
+            "use_custom_spacing": false,
+            "margin_top": 0,
+            "margin_right": 0,
+            "margin_bottom": 0,
+            "margin_left": 0,
+            "padding_top": 0,
+            "padding_right": 0,
+            "padding_bottom": 0,
+            "padding_left": 0
+          }
+        },
+        "title_3Mp6HG": {
+          "type": "title",
+          "settings": {
+            "font_size": 35,
+            "font_size_mobile": 0,
+            "font_family_choice": "heading",
+            "font_weight": "300",
+            "font_style": "normal",
+            "use_custom_spacing": true,
+            "margin_top": 0,
+            "margin_right": 0,
+            "margin_bottom": 6,
+            "margin_left": 0,
+            "padding_top": 6,
+            "padding_right": 52,
+            "padding_bottom": 0,
+            "padding_left": 0
+          }
+        },
+        "custom_text_qTGEY6": {
+          "type": "custom_text",
+          "settings": {
+            "font_size": 0,
+            "font_size_mobile": 0,
+            "font_family_choice": "theme",
+            "font_weight": "theme",
+            "font_style": "theme",
+            "use_custom_spacing": false,
+            "margin_top": 0,
+            "margin_right": 0,
+            "margin_bottom": 0,
+            "margin_left": 0,
+            "padding_top": 0,
+            "padding_right": 0,
+            "padding_bottom": 0,
+            "padding_left": 0
+          }
+        },
+        "description_fq6eUt": {
+          "type": "description",
+          "settings": {
+            "font_size": 0,
+            "font_size_mobile": 0,
+            "font_family_choice": "theme",
+            "font_weight": "theme",
+            "font_style": "theme",
+            "use_custom_spacing": false,
+            "margin_top": 0,
+            "margin_right": 0,
+            "margin_bottom": 0,
+            "margin_left": 0,
+            "padding_top": 0,
+            "padding_right": 0,
+            "padding_bottom": 0,
+            "padding_left": 0
+          }
+        },
+        "price_bF6NJE": {
+          "type": "price",
+          "settings": {
+            "show_vat_badge": true,
+            "show_free_sample_label": true,
+            "font_size": 0,
+            "font_size_mobile": 0,
+            "font_family_choice": "theme",
+            "font_weight": "theme",
+            "font_style": "theme",
+            "use_custom_spacing": false,
+            "margin_top": 0,
+            "margin_right": 0,
+            "margin_bottom": 0,
+            "margin_left": 0,
+            "padding_top": 0,
+            "padding_right": 0,
+            "padding_bottom": 0,
+            "padding_left": 0
+          }
+        },
+        "swatch_information_e6jmHh": {
+          "type": "swatch_information",
+          "settings": {
+            "text": "",
+            "font_size": 0,
+            "font_size_mobile": 0,
+            "font_family_choice": "theme",
+            "font_weight": "theme",
+            "font_style": "theme",
+            "use_custom_spacing": false,
+            "margin_top": 0,
+            "margin_right": 0,
+            "margin_bottom": 0,
+            "margin_left": 0,
+            "padding_top": 0,
+            "padding_right": 0,
+            "padding_bottom": 0,
+            "padding_left": 0
+          }
+        },
+        "variant_selector_yxNgrj": {
+          "type": "variant_selector",
+          "settings": {
+            "split_options": true,
+            "first_option_as_dropdown": false,
+            "display_mode": "image_text"
+          }
+        },
         "collection_popup_Y8Bric": {
           "type": "collection_popup",
           "settings": {
@@ -151,20 +295,35 @@
         }
       },
       "block_order": [
+        "badges_LCRwxy",
+        "sku_exHAcg",
+        "title_3Mp6HG",
+        "custom_text_qTGEY6",
+        "description_fq6eUt",
+        "price_bF6NJE",
+        "swatch_information_e6jmHh",
+        "variant_selector_yxNgrj",
         "collection_popup_Y8Bric",
         "collection_popup_nUtbfX",
         "cross_sell_VVehwj"
       ],
       "settings": {
+        "use_text_blocks": true,
         "show_sku": true,
         "show_vat_badge": true,
-        "show_free_sample_label": false,
+        "show_free_sample_label": true,
         "show_price": true,
         "show_call_to_action": true,
         "show_collection_popup": true,
         "contact_form_html": "<script src=\"https://js-eu1.hsforms.net/forms/embed/145723791.js\" defer></script>\n<div class=\"hs-form-frame\" data-region=\"eu1\" data-form-id=\"09631399-dabb-4b06-95ad-b7723e4d52c2\" data-portal-id=\"145723791\"></div>",
+        "contact_trigger_text": "Need help? Contact us",
+        "alt_contact_trigger_text": "submit a quick enquiry for this product",
+        "alt_contact_form_tags": "Bespoke,bespoke",
+        "alt_contact_form_html": "<script src=\"https://js-eu1.hsforms.net/forms/embed/145723791.js\" defer></script>\n<div class=\"hs-form-frame\" data-region=\"eu1\" data-form-id=\"23077edb-fd68-4e15-aa52-71f6dc48624a\" data-portal-id=\"145723791\"></div>",
         "lead_time_icon": "shopify://shop_images/dark-delivery-icon.svg",
         "lead_time_text": "Delivered",
+        "show_accordions": true,
+        "specifications_title": "Dimensions",
         "product_swatch_information": "<p>Experience the quality and texture of our finishes before you decide. Order a free sample swatch today and find the perfect match for your space with confidence.</p>",
         "show_thumbnails": true,
         "zoom": true,
@@ -172,9 +331,13 @@
         "autoplay_speed": 5,
         "arrows": true,
         "enlarge": true,
-        "show_design_services": false,
-        "design_services_text": "Interior design services",
-        "design_services_url": "",
+        "show_design_services": true,
+        "design_services_text": "Enquiring as part of a larger project?",
+        "design_services_url": "shopify://pages/about-us",
+        "show_additional_action": true,
+        "additional_action_text": "white glove delivery {{ product.metafields.custom.delivered_within.value }}",
+        "additional_action_url": "shopify://pages/delivery",
+        "additional_action_icon": "address-book",
         "sustainability_content": "",
         "warranty_content": "",
         "shipping_returns_content": "",
@@ -231,6 +394,8 @@
             "title": "New Arrivals",
             "handle": "new-arrivals",
             "product_feed_source": "recommendations",
+            "use_custom_collection": false,
+            "match_similar_names": false,
             "products": [],
             "collection": "",
             "seed_product": "",
@@ -246,6 +411,8 @@
       "name": "Product blocks",
       "settings": {
         "title": "You may also like",
+        "products_per_row": 4,
+        "max_products": 8,
         "section_padding": "--spacing-2xl"
       }
     },
