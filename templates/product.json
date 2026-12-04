@@ -193,7 +193,7 @@
           "settings": {
             "collection": "{{ product.metafields.custom.collection_popup3.value }}",
             "button_text": "Browse Handle Options",
-            "button_subtext": "View products without leaving the product page",
+            "button_subtext": "",
             "button_border": "1px solid #d9d9d9",
             "button_background_color": "#FFFEF8",
             "button_text_color": "#1a1a1a",
