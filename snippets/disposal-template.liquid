@@ -40,7 +40,17 @@
       <p class="collection-manual__title">{{ disposal.title }}</p>
 
       {%- for product in disposal.products limit: 50 -%}
-        <div class="collection-manual__item">
+  {%- assign v = product.selected_or_first_available_variant -%}
+  <div
+    class="collection-manual__item"
+    data-product-id="{{ product.id }}"
+    data-handle="{{ product.handle }}"
+    data-variant-id="{{ v.id }}"
+    data-title="{{ product.title | escape }}"
+    data-price="{{ v.price | divided_by: 100.0 }}"
+    data-sku="{{ v.sku | escape }}"
+    data-image="{{ product.featured_image | image_url: width: 200 }}"
+  >
           {%- if product.featured_image -%}
             <img
               class="collection-manual__img"
