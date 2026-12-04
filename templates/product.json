@@ -192,15 +192,15 @@
           "type": "collection_popup",
           "settings": {
             "collection": "{{ product.metafields.custom.collection_popup3.value }}",
-            "button_text": "Browse collection",
-            "button_subtext": "View products without leaving the product page",
+            "button_text": "Browse Handle Options",
+            "button_subtext": "",
             "button_border": "1px solid #d9d9d9",
-            "button_background_color": "#ffffff",
+            "button_background_color": "#FFFEF8",
             "button_text_color": "#1a1a1a",
-            "button_font_size": 16,
-            "button_font_weight": "700",
-            "modal_title": "Products in collection",
-            "modal_description": "Explore this collection without leaving the product page.",
+            "button_font_size": 14,
+            "button_font_weight": "400",
+            "modal_title": "Create Your Perfect Origins Look",
+            "modal_description": "Create an Origins look perfectly suited to your space with our crosshatch handle options. Choose the standard handle or upgrade to a black or gold finish for a more elevated, considered look across your care home furniture.",
             "products_limit": 8
           }
         },
