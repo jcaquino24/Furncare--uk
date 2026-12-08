@@ -83,6 +83,19 @@
             "lightbox_caption": ""
           }
         },
+        "image_card_TbLzw8": {
+          "type": "image_card",
+          "settings": {
+            "image": "shopify://shop_images/Adam_Guerrero_-_B_W.jpg",
+            "hover_image": "shopify://shop_images/Adam_Guerrero.jpg",
+            "title": "Adam Guerrero",
+            "subtitle": "Project Manager",
+            "text": "<p>Contact Adam: adam.guerrero@furncare.co.uk</p>",
+            "block_colour_scheme": "dark-mode",
+            "show_gradient": false,
+            "lightbox_caption": ""
+          }
+        },
         "image_card_zg4VqD": {
           "type": "image_card",
           "settings": {
@@ -108,26 +121,13 @@
             "show_gradient": false,
             "lightbox_caption": ""
           }
-        },
-        "image_card_a6JPa7": {
-          "type": "image_card",
-          "settings": {
-            "image": "shopify://shop_images/Ben_Southall_1a9d261d-04af-44c9-9992-d3c6ba3adcda.jpg",
-            "hover_image": "shopify://shop_images/Ben_Southall.png",
-            "title": "Ben Southall",
-            "subtitle": "FINANCE DIRECTOR",
-            "text": "<p>Contact Ben: ben.southall@furncare.co.uk</p>",
-            "block_colour_scheme": "dark-mode",
-            "show_gradient": false,
-            "lightbox_caption": ""
-          }
         }
       },
       "block_order": [
         "image_card_hnLrPL",
+        "image_card_TbLzw8",
         "image_card_zg4VqD",
-        "image_card_NetWXa",
-        "image_card_a6JPa7"
+        "image_card_NetWXa"
       ],
       "name": "Image text blocks",
       "settings": {
@@ -142,6 +142,19 @@
     "image_text_blocks_8w6bAc": {
       "type": "image-text-blocks",
       "blocks": {
+        "image_card_ndW3rk": {
+          "type": "image_card",
+          "settings": {
+            "image": "shopify://shop_images/Ben_Southall_1a9d261d-04af-44c9-9992-d3c6ba3adcda.jpg",
+            "hover_image": "shopify://shop_images/Ben_Southall.png",
+            "title": "Ben Southall",
+            "subtitle": "FINANCE DIRECTOR",
+            "text": "<p>Contact Ben: ben.southall@furncare.co.uk</p>",
+            "block_colour_scheme": "dark-mode",
+            "show_gradient": false,
+            "lightbox_caption": ""
+          }
+        },
         "image_card_rb9WiY": {
           "type": "image_card",
           "settings": {
@@ -181,26 +194,13 @@
             "show_gradient": false,
             "lightbox_caption": ""
           }
-        },
-        "image_card_TQ4HWY": {
-          "type": "image_card",
-          "settings": {
-            "image": "shopify://shop_images/Damian_Temple_B_W.png",
-            "hover_image": "shopify://shop_images/Damian_Temple.png",
-            "title": "Damian Temple",
-            "subtitle": "Business Development Manager",
-            "text": "<p>Contact Damian: damian.temple@furncare.co.uk</p>",
-            "block_colour_scheme": "dark-mode",
-            "show_gradient": false,
-            "lightbox_caption": ""
-          }
         }
       },
       "block_order": [
+        "image_card_ndW3rk",
         "image_card_rb9WiY",
         "image_card_BkPkaF",
-        "image_card_CBJGJw",
-        "image_card_TQ4HWY"
+        "image_card_CBJGJw"
       ],
       "name": "Image text blocks",
       "settings": {
@@ -215,6 +215,19 @@
     "image_text_blocks_kTRnwi": {
       "type": "image-text-blocks",
       "blocks": {
+        "image_card_W7yPAC": {
+          "type": "image_card",
+          "settings": {
+            "image": "shopify://shop_images/Damian_Temple_B_W.png",
+            "hover_image": "shopify://shop_images/Damian_Temple.png",
+            "title": "Damian Temple",
+            "subtitle": "Business Development Manager",
+            "text": "<p>Contact Damian: damian.temple@furncare.co.uk</p>",
+            "block_colour_scheme": "dark-mode",
+            "show_gradient": false,
+            "lightbox_caption": ""
+          }
+        },
         "image_card_cnKgXx": {
           "type": "image_card",
           "settings": {
@@ -253,27 +266,13 @@
             "show_gradient": false,
             "lightbox_caption": ""
           }
-        },
-        "image_card_R7kHDH": {
-          "type": "image_card",
-          "settings": {
-            "image": "shopify://shop_images/Emily-Kilkenny_B_W-for-web.jpg",
-            "image_mobile": "shopify://shop_images/Emily-Kilkenny_B_W-for-web.jpg",
-            "hover_image": "shopify://shop_images/Emily_Kilkenny.png",
-            "title": "Emily Kilkenny",
-            "subtitle": "Sales Support Executive",
-            "text": "<p>Contact Emily: emily.kilkenny@furncare.co.uk</p>",
-            "block_colour_scheme": "dark-mode",
-            "show_gradient": false,
-            "lightbox_caption": ""
-          }
         }
       },
       "block_order": [
+        "image_card_W7yPAC",
         "image_card_cnKgXx",
         "image_card_GFzrYz",
-        "image_card_gzfknB",
-        "image_card_R7kHDH"
+        "image_card_gzfknB"
       ],
       "name": "Image text blocks",
       "settings": {
@@ -288,6 +287,20 @@
     "image_text_blocks_8ERLYk": {
       "type": "image-text-blocks",
       "blocks": {
+        "image_card_R48VrN": {
+          "type": "image_card",
+          "settings": {
+            "image": "shopify://shop_images/Emily-Kilkenny_B_W-for-web.jpg",
+            "image_mobile": "shopify://shop_images/Emily-Kilkenny_B_W-for-web.jpg",
+            "hover_image": "shopify://shop_images/Emily_Kilkenny.png",
+            "title": "Emily Kilkenny",
+            "subtitle": "Sales Support Executive",
+            "text": "<p>Contact Emily: emily.kilkenny@furncare.co.uk</p>",
+            "block_colour_scheme": "dark-mode",
+            "show_gradient": false,
+            "lightbox_caption": ""
+          }
+        },
         "image_card_cNfiPK": {
           "type": "image_card",
           "settings": {
@@ -326,26 +339,13 @@
             "show_gradient": false,
             "lightbox_caption": ""
           }
-        },
-        "image_card_krmdcC": {
-          "type": "image_card",
-          "settings": {
-            "image": "shopify://shop_images/Untitled_-_August_14_2026_at_15.12.56.png",
-            "hover_image": "shopify://shop_images/Jo.png",
-            "title": "Jo Hazelle Tadlas",
-            "subtitle": "System Developer",
-            "text": "<p>Contact Jo: jo-hazelle.tadlas@furncare.co.uk</p>",
-            "block_colour_scheme": "dark-mode",
-            "show_gradient": false,
-            "lightbox_caption": ""
-          }
         }
       },
       "block_order": [
+        "image_card_R48VrN",
         "image_card_cNfiPK",
         "image_card_KpQgPx",
-        "image_card_y49iGr",
-        "image_card_krmdcC"
+        "image_card_y49iGr"
       ],
       "name": "Image text blocks",
       "settings": {
@@ -360,6 +360,19 @@
     "image_text_blocks_bNU4RW": {
       "type": "image-text-blocks",
       "blocks": {
+        "image_card_NrfA9r": {
+          "type": "image_card",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_-_August_14_2026_at_15.12.56.png",
+            "hover_image": "shopify://shop_images/Jo.png",
+            "title": "Jo Hazelle Tadlas",
+            "subtitle": "System Developer",
+            "text": "<p>Contact Jo: jo-hazelle.tadlas@furncare.co.uk</p>",
+            "block_colour_scheme": "dark-mode",
+            "show_gradient": false,
+            "lightbox_caption": ""
+          }
+        },
         "image_card_jWhD7C": {
           "type": "image_card",
           "settings": {
@@ -398,26 +411,13 @@
             "show_gradient": false,
             "lightbox_caption": ""
           }
-        },
-        "image_card_UtEVXV": {
-          "type": "image_card",
-          "settings": {
-            "image": "shopify://shop_images/Lloyd-Bradley-B_W_for-web.jpg",
-            "hover_image": "shopify://shop_images/Lloyd_Bradley.png",
-            "title": "Lloyd Bradley",
-            "subtitle": "Production Supervisor",
-            "text": "<p>Contact Lloyd: lloyd.bradley@furncare.co.uk</p>",
-            "block_colour_scheme": "dark-mode",
-            "show_gradient": false,
-            "lightbox_caption": ""
-          }
         }
       },
       "block_order": [
+        "image_card_NrfA9r",
         "image_card_jWhD7C",
         "image_card_wKdEEm",
-        "image_card_dKU8LC",
-        "image_card_UtEVXV"
+        "image_card_dKU8LC"
       ],
       "name": "Image text blocks",
       "settings": {
@@ -432,6 +432,19 @@
     "image_text_blocks_ALbkEp": {
       "type": "image-text-blocks",
       "blocks": {
+        "image_card_P6nDFK": {
+          "type": "image_card",
+          "settings": {
+            "image": "shopify://shop_images/Lloyd-Bradley-B_W_for-web.jpg",
+            "hover_image": "shopify://shop_images/Lloyd_Bradley.png",
+            "title": "Lloyd Bradley",
+            "subtitle": "Production Supervisor",
+            "text": "<p>Contact Lloyd: lloyd.bradley@furncare.co.uk</p>",
+            "block_colour_scheme": "dark-mode",
+            "show_gradient": false,
+            "lightbox_caption": ""
+          }
+        },
         "image_card_Y8N4Gy": {
           "type": "image_card",
           "settings": {
@@ -470,26 +483,13 @@
             "show_gradient": false,
             "lightbox_caption": ""
           }
-        },
-        "image_card_PcJFJq": {
-          "type": "image_card",
-          "settings": {
-            "image": "shopify://shop_images/Molly_Tinker.jpg",
-            "hover_image": "shopify://shop_images/Molly_Tinker.png",
-            "title": "Molly Tinker",
-            "subtitle": "Brand & Marketing Projects Coordinator",
-            "text": "<p>Contact Molly: molly.tinker@furncare.co.uk</p>",
-            "block_colour_scheme": "dark-mode",
-            "show_gradient": false,
-            "lightbox_caption": ""
-          }
         }
       },
       "block_order": [
+        "image_card_P6nDFK",
         "image_card_Y8N4Gy",
         "image_card_MDykGK",
-        "image_card_7N3hTh",
-        "image_card_PcJFJq"
+        "image_card_7N3hTh"
       ],
       "name": "Image text blocks",
       "settings": {
@@ -504,6 +504,19 @@
     "image_text_blocks_YWfmBd": {
       "type": "image-text-blocks",
       "blocks": {
+        "image_card_dq8Ra9": {
+          "type": "image_card",
+          "settings": {
+            "image": "shopify://shop_images/Molly_Tinker.jpg",
+            "hover_image": "shopify://shop_images/Molly_Tinker.png",
+            "title": "Molly Tinker",
+            "subtitle": "Brand & Marketing Projects Coordinator",
+            "text": "<p>Contact Molly: molly.tinker@furncare.co.uk</p>",
+            "block_colour_scheme": "dark-mode",
+            "show_gradient": false,
+            "lightbox_caption": ""
+          }
+        },
         "image_card_jeKqnp": {
           "type": "image_card",
           "settings": {
@@ -542,26 +555,13 @@
             "show_gradient": false,
             "lightbox_caption": ""
           }
-        },
-        "image_card_JxTThj": {
-          "type": "image_card",
-          "settings": {
-            "image": "shopify://shop_images/Randal_Southall.jpg",
-            "hover_image": "shopify://shop_images/Randal_Southall.png",
-            "title": "Randal Southall",
-            "subtitle": "SALES & MARKETING DIRECTOR",
-            "text": "<p>Contact Randal: randal.southall@furncare.co.uk</p>",
-            "block_colour_scheme": "dark-mode",
-            "show_gradient": false,
-            "lightbox_caption": ""
-          }
         }
       },
       "block_order": [
+        "image_card_dq8Ra9",
         "image_card_jeKqnp",
         "image_card_XPpGWU",
-        "image_card_J66CFh",
-        "image_card_JxTThj"
+        "image_card_J66CFh"
       ],
       "name": "Image text blocks",
       "settings": {
@@ -587,13 +587,15 @@
             "lightbox_caption": ""
           }
         },
-        "image_card_y3Nxfr": {
+        "image_card_eyGJ6L": {
           "type": "image_card",
           "settings": {
-            "title": "",
-            "subtitle": "",
-            "text": "",
-            "block_colour_scheme": "light-mode",
+            "image": "shopify://shop_images/Randal_Southall.jpg",
+            "hover_image": "shopify://shop_images/Randal_Southall.png",
+            "title": "Randal Southall",
+            "subtitle": "SALES & MARKETING DIRECTOR",
+            "text": "<p>Contact Randal: randal.southall@furncare.co.uk</p>",
+            "block_colour_scheme": "dark-mode",
             "show_gradient": false,
             "lightbox_caption": ""
           }
@@ -627,7 +629,7 @@
       },
       "block_order": [
         "image_card_iYiXjQ",
-        "image_card_y3Nxfr",
+        "image_card_eyGJ6L",
         "image_card_Ccgrzd",
         "image_card_YnLEtY"
       ],
