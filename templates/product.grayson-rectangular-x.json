@@ -15,7 +15,7 @@
         "collection_popup_Y8Bric": {
           "type": "collection_popup",
           "settings": {
-            "collection": "grayson-square-tables-base-options-copy",
+            "collection": "grayson-rectangular-tables-base-options",
             "button_text": "Browse Base Options",
             "button_subtext": "",
             "button_border": "1.5px solid #d9d9d9",
@@ -32,7 +32,7 @@
           "type": "collection_popup",
           "disabled": true,
           "settings": {
-            "collection": "grayson-square-tables-curve-base-size-options-copy",
+            "collection": "grayson-square-tables-cross-base-size-options",
             "button_text": "Browse Size Options",
             "button_subtext": "",
             "button_border": "1px solid #d9d9d9",
