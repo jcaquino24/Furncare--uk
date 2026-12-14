@@ -127,6 +127,7 @@
 
 <div class="button_container">
 {% unless customer and blocked_customers contains customer_id %}
+{% unless product.metafields.custom.purchasable.value == false %}
 {%- form 'product',
   product,
   class: 'ProductForm product-card__form',
@@ -145,6 +146,7 @@
   </button>
 
 {%- endform -%}
+{% endunless %}
 {% endunless %}
       
         <a
