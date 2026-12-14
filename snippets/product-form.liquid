@@ -143,6 +143,7 @@
 
     {% if show_call_to_action %}
       <div class="{{ base_class }}__button__wrapper">
+        {% if is_portal_company or product.metafields.custom.purchasable.value != false %}
         <div class="{{ base_class }}__quantity">
           {% render 'quantity-selector',
             id: 'product-quantity',
@@ -153,6 +154,7 @@
             variant: current_variant
           %}
         </div>
+        {% endif %}
 
         {% comment %}
           If product is completely sold out show either notify me modal toggle CTA or sold out CTA depending on product tags
