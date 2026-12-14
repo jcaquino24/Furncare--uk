@@ -169,6 +169,7 @@
             }
           {% endstyle %}
           {% else %}
+          {% unless product.metafields.custom.purchasable.value == false %}
           <button
             type="submit"
             class="{{ base_class }}__atc-button button button--primary button--full-width button--md"
@@ -181,6 +182,7 @@
               {% render 'icons', icon: 'cart' %}
             </span>
           </button>
+          {% endunless %}
           {% endif %}
 
           {% if show_notify_modal %}

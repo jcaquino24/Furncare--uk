@@ -136,7 +136,7 @@
 
 <div class="button_container">
 
-{% unless is_portal_company %}
+{% unless is_portal_company or product.metafields.custom.purchasable.value == false %}
 {%- form 'product',
   product,
   class: 'ProductForm product-card__form',
