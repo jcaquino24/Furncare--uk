@@ -20,7 +20,9 @@
            {% render 'product-card', product: recommendation %}
               <div class="custom-recommendations__info">
                 <span class="custom-recommendations__title">{{ recommendation.title }}</span>
-                <span class="custom-recommendations__price">{{ recommendation.price | money }}</span>
+                {% unless recommendation.metafields.custom.hideprice.value == true %}
+                  <span class="custom-recommendations__price">{{ recommendation.price | money }}</span>
+                {% endunless %}
               </div>
             </a>
             {% comment %} End of Fallback Card Structure {% endcomment %}

@@ -142,9 +142,11 @@
           {{ hotspot.settings.description }}
         </p>
 
+        {% unless product.metafields.custom.hideprice.value == true %}
         <p class="hotspots__product-price eyebrow-2xs eyebrow-2xs--bold">
           {{ product.price | money }}
         </p>
+        {% endunless %}
 
         <div class="hotspots__product-actions">
           {% render 'button',

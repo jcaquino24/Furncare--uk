@@ -136,9 +136,11 @@
         {%- endfor -%}
       </ul>
 
+      {% unless feat_prod.metafields.custom.hideprice.value == true %}
       <span class="fp-price">
         {% if feat_prod != blank %}{{ feat_prod.price | money }}{% else %}$149.00{% endif %}
       </span>
+      {% endunless %}
 
       {%- if feat_prod != blank -%}
         {%- form 'product', feat_prod -%}

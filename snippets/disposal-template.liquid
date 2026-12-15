@@ -66,7 +66,9 @@
 
           <div>
             <span class="collection-manual__name">{{ product.title }}</span>
-            <span class="collection-manual__price">{{ product.price | money }}</span>
+            {% unless product.metafields.custom.hideprice.value == true %}
+              <span class="collection-manual__price">{{ product.price | money }}</span>
+            {% endunless %}
           </div>
 
           <input

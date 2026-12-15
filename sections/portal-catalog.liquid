@@ -15,7 +15,9 @@
                   {{ product.featured_image | image_url: width: 500 | image_tag: loading: 'lazy', widths: '250, 500', alt: product.title }}
                 {%- endif -%}
                 <strong>{{ product.title }}</strong>
-                <span>{{ product.price | money }}</span>
+                {% unless product.metafields.custom.hideprice.value == true %}
+                  <span>{{ product.price | money }}</span>
+                {% endunless %}
               </a>
             </li>
           {%- endfor -%}

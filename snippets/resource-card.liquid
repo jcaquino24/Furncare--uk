@@ -131,7 +131,9 @@
     </p>
 
     {% if resource_type == 'product' %}
+      {% unless resource.metafields.custom.hideprice.value == true %}
       {% render 'price', product_resource: resource, show_unit_price: true %}
+      {% endunless %}
     {% elsif resource_type == 'collection' and single_thumbnail_collection == false %}
       <p class="resource-card__subtext paragraph">
         {{- 'content.search_results_resource_products_count' | t: count: resource.all_products_count -}}
