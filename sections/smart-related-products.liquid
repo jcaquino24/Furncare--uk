@@ -56,7 +56,9 @@
                 </div>
                 <div class="info">
                   <p class="title">{{ product.title }}</p>
-                  <span class="price">{{ product.price | money }}</span>
+                  {% unless product.metafields.custom.hideprice.value == true %}
+                    <span class="price">{{ product.price | money }}</span>
+                  {% endunless %}
                 </div>
               </a>
             </div>

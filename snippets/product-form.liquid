@@ -156,8 +156,10 @@
             data-add-to-cart
           >
             <span style="justify-content:center;">
-              {{ 'product.add_to_cart' | t }} -
-              <span data-atc-price>{{ current_variant.price | money }}</span>
+              {{ 'product.add_to_cart' | t }}
+              {% unless product.metafields.custom.hideprice.value == true %}
+                - <span data-atc-price>{{ current_variant.price | money }}</span>
+              {% endunless %}
               {% render 'icons', icon: 'cart' %}
             </span>
           </button>

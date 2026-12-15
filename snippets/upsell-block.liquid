@@ -25,6 +25,7 @@
         <div class="upsell-block__title eyebrow-xs eyebrow-xs--bold">
           {{ title }}
         </div>
+        {% unless upsell_product_object.metafields.custom.hideprice.value == true %}
         <div class="upsell-block__price eyebrow-xs eyebrow-xs--bold">
           +
           {% render 'price',
@@ -32,6 +33,7 @@
             use_variant: true
           %}
         </div>
+        {% endunless %}
       </div>
       <div class="upsell-block__content-text">
         {{ content }}
@@ -45,10 +47,14 @@
         data-variant-id="{{ upsell_product_object.selected_or_first_available_variant.id }}"
         data-quantity="1"
       >
-        {% assign product_price = upsell_product_object.selected_or_first_available_variant.price
-          | money
-        %}
-        {{ 'upsells.add_for_price_text' | t: price: product_price }}
+        {% if upsell_product_object.metafields.custom.hideprice.value == true %}
+          {{ 'product.add_to_cart' | t }}
+        {% else %}
+          {% assign product_price = upsell_product_object.selected_or_first_available_variant.price
+            | money
+          %}
+          {{ 'upsells.add_for_price_text' | t: price: product_price }}
+        {% endif %}
         {% render 'icons', icon: 'cart' %}
       </button>
     </div>

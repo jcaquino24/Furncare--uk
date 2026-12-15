@@ -68,7 +68,7 @@
 
   {% comment %} Price {% endcomment %}
   {%- assign has_swatch_collections = product.metafields.custom.swatch_collections.value -%}
-  {% if section.settings.show_price %}
+  {% if section.settings.show_price and product.metafields.custom.hideprice.value != true %}
     <div data-product-price>
       {% render 'price',
         product: product,

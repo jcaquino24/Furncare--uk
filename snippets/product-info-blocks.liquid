@@ -62,6 +62,7 @@
       </div>
 
     {%- when 'price' -%}
+      {% unless product.metafields.custom.hideprice.value == true %}
       {% render 'product-info-font-size', block: block, section_id: section_id, children: '.price__item' %}
       <div class="product-info__block-{{ block.id }}" data-product-price {{ block.shopify_attributes }}>
         {% render 'price',
@@ -73,6 +74,7 @@
           force_from_price: has_swatch_collections
         %}
       </div>
+      {% endunless %}
 
     {%- when 'description' -%}
       {%- if product.description != blank -%}

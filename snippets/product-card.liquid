@@ -301,7 +301,7 @@
       {% endif %}
 
       {% comment %} Price {% endcomment %}
-      {% if show_price %}
+      {% if show_price and product.metafields.custom.hideprice.value != true %}
         <div class="product-card__price-container eyebrow-xs eyebrow-xs--bold">
           {% comment %} Compare at price {% endcomment %}
           {% if show_compare_at_price and product.compare_at_price %}

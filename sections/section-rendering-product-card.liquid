@@ -37,9 +37,11 @@
     {% render 'variant-quick-add', product_resource: product %}
     {% render 'variant-swatches', product_resource: product, has_option_selected: true %}
 
+    {% unless product.metafields.custom.hideprice.value == true %}
     <product-price>
       {% render 'price', product_resource: product, show_unit_price: true %}
     </product-price>
+    {% endunless %}
   </a>
 </product-card>
 {%- if settings.transition_to_main_product -%}
