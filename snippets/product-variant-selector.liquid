@@ -188,6 +188,12 @@
         var jsonEl = selector.querySelector('[data-variant-json]');
         var variants = jsonEl ? JSON.parse(jsonEl.textContent) : [];
 
+        function updateVariantUrl(variantId) {
+          var url = new URL(window.location.href);
+          url.searchParams.set('variant', variantId);
+          window.history.replaceState(window.history.state, '', url.toString());
+        }
+
         if (!isSplit || variants.length === 0) {
           // Legacy single list mode
           selector.addEventListener('click', function (event) {
@@ -235,6 +241,8 @@
               variantInput.value = button.dataset.variantId;
               variantInput.dispatchEvent(new Event('change', { bubbles: true }));
             }
+
+            updateVariantUrl(button.dataset.variantId);
 
             window.dispatchEvent(new CustomEvent('variant:changed', {
               detail: {
@@ -367,6 +375,8 @@
           }
 
           updateOptionsState();
+          var matchingVariant = getVariantForOptions(selectedOptions);
+          if (matchingVariant) updateVariantUrl(matchingVariant.id);
         }
 
         function applyVariantChange(variant) {
