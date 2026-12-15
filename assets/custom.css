@@ -645,7 +645,8 @@
   grid-template-columns: 1fr;
 }
 
-.product-collection-popup__buttons--two {
+.product-collection-popup__buttons--two,
+.product-collection-popup__buttons--four {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
@@ -942,11 +943,6 @@
 
   .product-collection-popup-block__subtext {
     font-size: 0.72rem;
-  }
-
-  .product-collection-popup__buttons--two,
-  .product-collection-popup__buttons--three {
-    grid-template-columns: 1fr;
   }
 }
 
