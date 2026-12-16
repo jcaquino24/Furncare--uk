@@ -183,48 +183,6 @@
     },
     "blocks_EKCcUh": {
       "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_8c6d895_8QDpGh": {
-          "type": "ai_gen_block_8c6d895",
-          "settings": {
-            "video": "shopify://files/videos/Furncare_Warton Point Video.mp4",
-            "autoplay": true,
-            "loop": true,
-            "muted": true,
-            "controls": true,
-            "video_position": "first",
-            "eyebrow": "",
-            "heading": "Handcrafted in Norfolk.",
-            "text": "<p>We manufacture furniture with the realities of care environments in mind, giving us greater control over quality, consistency and finish from the very start.<br/><br/>Keeping manufacturing close means we can respond more effectively to project requirements, maintain high standards and apply our specialist care-sector knowledge directly to the products we make.<br/><br/>It’s all part of giving our customers greater confidence in the furniture they specify, install and use every day.</p>",
-            "button_label": "Visit Us",
-            "button_link": "shopify://pages/visit-us",
-            "desktop_width_percent": 100,
-            "vertical_alignment": "center",
-            "text_alignment": "left",
-            "gap": 50,
-            "mobile_gap": 25,
-            "minimum_height": 750,
-            "media_height": 600,
-            "mobile_media_height": 320,
-            "content_padding": 100,
-            "mobile_content_padding": 25,
-            "background_color": "#f9f7f0",
-            "text_color": "#243222",
-            "accent_color": "#6b4f3a",
-            "button_color": "#243222",
-            "button_text_color": "#f9f7f0",
-            "heading_size": 52,
-            "mobile_heading_size": 32,
-            "body_size": 16,
-            "media_radius": 0,
-            "button_radius": 6
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_8c6d895_8QDpGh"
-      ],
       "name": "Video with text",
       "settings": {}
     },
@@ -265,48 +223,6 @@
     },
     "blocks_TwYYM6": {
       "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_8c6d895_kxkUAc": {
-          "type": "ai_gen_block_8c6d895",
-          "settings": {
-            "video": "shopify://files/videos/Furncare Edit V6.mp4",
-            "autoplay": true,
-            "loop": true,
-            "muted": true,
-            "controls": true,
-            "video_position": "last",
-            "eyebrow": "",
-            "heading": "Family is at the heart of everything we do.",
-            "text": "<p>As a family-run business, we’ve grown by staying close to our customers, our team and the values we started with. That means taking pride in what we do, building lasting relationships and caring about the details at every stage.</p>",
-            "button_label": "Meet our Team",
-            "button_link": "shopify://pages/our-people",
-            "desktop_width_percent": 100,
-            "vertical_alignment": "center",
-            "text_alignment": "left",
-            "gap": 50,
-            "mobile_gap": 25,
-            "minimum_height": 750,
-            "media_height": 600,
-            "mobile_media_height": 320,
-            "content_padding": 100,
-            "mobile_content_padding": 25,
-            "background_color": "#f9f7f0",
-            "text_color": "#243222",
-            "accent_color": "#6b4f3a",
-            "button_color": "#243222",
-            "button_text_color": "#f9f7f0",
-            "heading_size": 52,
-            "mobile_heading_size": 32,
-            "body_size": 16,
-            "media_radius": 0,
-            "button_radius": 6
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_8c6d895_kxkUAc"
-      ],
       "name": "Video with text",
       "settings": {}
     },
@@ -1062,6 +978,96 @@
         "secondary_button_hover_color": "#243222",
         "secondary_button_hover_border": "#f9f7f0"
       }
+    },
+    "image_video_banner_acfbnc": {
+      "type": "image-video-banner",
+      "blocks": {
+        "eyebrow_xMGewJ": {
+          "type": "eyebrow",
+          "disabled": true,
+          "settings": {
+            "text": "Retirement furniture",
+            "eyebrow_size": "sm",
+            "text_color": "#f9f7f0"
+          }
+        },
+        "title_LDWLBd": {
+          "type": "title",
+          "disabled": true,
+          "settings": {
+            "text": "Designed for Comfort, Built for <em>Care</em>.",
+            "title_element": "h2",
+            "title_size": "xl",
+            "text_color": "#f9f7f0"
+          }
+        },
+        "button_8UcWdy": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "text": "Button",
+            "button_url": "",
+            "new_tab": false,
+            "button_style": "primary",
+            "button_font_size": 16,
+            "button_font_color": "#ffffff",
+            "button_background": "#1f1f1f",
+            "button_border_width": 1,
+            "button_border_color": "#ffffff",
+            "button_padding": 12
+          }
+        },
+        "card_7fEBJQ": {
+          "type": "card",
+          "disabled": true,
+          "settings": {
+            "title": "Card Title",
+            "tagline": "Card tagline",
+            "button_text": "Shop now",
+            "button_url": "",
+            "button_style": "primary",
+            "new_tab": false,
+            "card_style": "base-white-01"
+          }
+        },
+        "card_TNF9MW": {
+          "type": "card",
+          "disabled": true,
+          "settings": {
+            "title": "Card Title",
+            "tagline": "Card tagline",
+            "button_text": "Shop now",
+            "button_url": "",
+            "button_style": "primary",
+            "new_tab": false,
+            "card_style": "base-white-01"
+          }
+        }
+      },
+      "block_order": [
+        "eyebrow_xMGewJ",
+        "title_LDWLBd",
+        "button_8UcWdy",
+        "card_7fEBJQ",
+        "card_TNF9MW"
+      ],
+      "name": "Image - Video Banner",
+      "settings": {
+        "height_desktop": 720,
+        "height_mobile": 540,
+        "maintain_aspect_ratio": false,
+        "add_header_offset": false,
+        "media_type": "video",
+        "video_desktop": "shopify://files/videos/Furncare 2026 Round Up.mp4",
+        "show_controls": false,
+        "mute_video": true,
+        "autoplay_video": true,
+        "show_overlay": false,
+        "overlay_background": "",
+        "colour_scheme": "light",
+        "content_position": "center-center",
+        "content_alignment": "left"
+      }
     }
   },
   "order": [
@@ -1077,6 +1083,7 @@
     "proposition",
     "furncare_about_pathways_RVaAzR",
     "image_video_banner_gfwFXG",
-    "final_cta"
+    "final_cta",
+    "image_video_banner_acfbnc"
   ]
 }
