@@ -340,14 +340,17 @@
         </div>
       {% endif %}
 
-      {% if product.metafields.custom.delivered_within != blank %}
-        <div class="product-card__delivered-within body-sm">
-          {{
-            settings.delivered_within_icon
-            | image_url: width: 32
-            | image_tag: width: 16
-          }}
-          {{ product.metafields.custom.delivered_within }}
+      {% assign delivered_within = first_variant.metafields.custom.delivered_within.value | default: product.metafields.custom.delivered_within.value %}
+      {% if delivered_within != blank or card_variants_html contains 'product-card__variants' %}
+        <div class="product-card__delivered-within body-sm" {% if delivered_within == blank %}hidden{% endif %}>
+          {% if settings.delivered_within_icon != blank %}
+            {{
+              settings.delivered_within_icon
+              | image_url: width: 32
+              | image_tag: width: 16
+            }}
+          {% endif %}
+          <span data-card-delivery-text>{{ delivered_within | escape }}</span>
         </div>
       {% endif %}
     </div>
@@ -359,6 +362,10 @@
 {% endif %}
 
 {% stylesheet %}
+  .product-card .product-card__delivered-within[hidden] {
+    display: none;
+  }
+
   .product-card.product-card--hover-buttons-only:hover .product-card__alternate-image {
     opacity: 0;
   }

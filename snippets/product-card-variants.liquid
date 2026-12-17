@@ -73,6 +73,7 @@
           href="{{ product.url | split: '?' | first }}?variant={{ swatch_variant.id }}"
           title="{{ value.name | escape }}"
           aria-label="{{ value.name | escape }}"
+          data-card-delivered-within="{{ swatch_variant.metafields.custom.delivered_within.value | default: product.metafields.custom.delivered_within.value | escape }}"
           {%- if swatch_variant.featured_image != blank %}
           data-card-image-src="{{ swatch_variant.featured_image | image_url: width: 800 }}"
           data-card-image-srcset="{{ swatch_variant.featured_image | image_url: width: 400 }} 400w, {{ swatch_variant.featured_image | image_url: width: 800 }} 800w"
@@ -114,6 +115,11 @@
       event.preventDefault();
       img.src = swatch.dataset.cardImageSrc;
       img.srcset = swatch.dataset.cardImageSrcset;
+      var deliveryText = card.querySelector('[data-card-delivery-text]');
+      if (deliveryText) {
+        deliveryText.textContent = swatch.dataset.cardDeliveredWithin;
+        deliveryText.parentElement.hidden = !swatch.dataset.cardDeliveredWithin;
+      }
       card.querySelectorAll('.product-card__variant').forEach(function (el) {
         el.classList.toggle('is-selected', el === swatch);
       });
