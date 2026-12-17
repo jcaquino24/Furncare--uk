@@ -213,6 +213,7 @@
         "tab_padding_y": 14,
         "scheme_columns_desktop": 2,
         "scheme_columns_mobile": 1,
+        "product_image_hover": true,
         "products_columns_desktop": 4,
         "products_columns_mobile": 1
       }
