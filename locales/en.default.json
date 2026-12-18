@@ -30,7 +30,8 @@
     "loading": "loading",
     "next_tabs": "Next tabs",
     "previous_tabs": "Previous tabs",
-    "view_larger_image": "View larger image"
+    "view_larger_image": "View larger image",
+    "view_linked_page": "View linked page"
   },
   "header": {
     "account": "Log in / My Account",

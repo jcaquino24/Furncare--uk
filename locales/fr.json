@@ -21,7 +21,8 @@
     "modal_element": "This is a modal window.",
     "drawer_element": "This is a drawer element.",
     "close": "close",
-    "loading": "loading"
+    "loading": "loading",
+    "view_linked_page": "Voir la page associée"
   },
   "header": {
     "getting_started": "Getting Started",

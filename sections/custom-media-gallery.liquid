@@ -61,8 +61,10 @@
             <div class="media-gallery__marquee-track" {% if copy == 2 %}aria-hidden="true"{% endif %}>
               {% assign slide_index = 0 %}
               {% assign item_enable_lightbox = enable_lightbox %}
+              {% assign is_duplicate = false %}
               {% if copy == 2 %}
                 {% assign item_enable_lightbox = false %}
+                {% assign is_duplicate = true %}
               {% endif %}
               {% for block in blocks %}
                 <div class="media-gallery__marquee-item">
@@ -76,6 +78,7 @@
                     lightbox_id: lightbox_id,
                     slide_index: slide_index,
                     aspect_ratio: aspect_ratio,
+                    is_duplicate: is_duplicate,
                     block: block
                   %}
                 </div>
@@ -376,7 +379,8 @@
     animation: media-gallery-scroll var(--media-gallery-marquee-duration, 30s) linear infinite;
   }
 
-  .media-gallery__marquee:hover .media-gallery__marquee-track {
+  .media-gallery__marquee:hover .media-gallery__marquee-track,
+  .media-gallery__marquee:focus-within .media-gallery__marquee-track {
     animation-play-state: paused;
   }
 
@@ -462,6 +466,11 @@
     border: none;
     background: none;
     cursor: zoom-in;
+  }
+
+  .media-gallery__link {
+    display: block;
+    width: 100%;
   }
 
   .media-gallery__zoom-icon {
@@ -906,6 +915,12 @@
           "type": "image_picker",
           "id": "image_mobile",
           "label": "Mobile image (optional)"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Image link",
+          "info": "When set, clicking the image follows this link instead of opening the lightbox."
         },
         {
           "type": "text",
