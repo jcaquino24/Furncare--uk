@@ -38,7 +38,18 @@
   "
 >
   <div class="media-gallery__media">
-    {% if enable_lightbox and image != blank %}
+    {% if block.settings.link != blank %}
+      {% assign link_label = heading | default: image.alt %}
+      {% if link_label == blank %}
+        {% assign link_label = 'accessibility.view_linked_page' | t %}
+      {% endif %}
+      <a
+        class="media-gallery__link"
+        href="{{ block.settings.link | escape }}"
+        aria-label="{{ link_label | escape }}"
+        {% if is_duplicate %}tabindex="-1"{% endif %}
+      >
+    {% elsif enable_lightbox and image != blank %}
       <button
         type="button"
         class="media-gallery__zoom-trigger"
@@ -63,7 +74,9 @@
       sizes: '100vw'
     %}
 
-    {% if enable_lightbox and image != blank %}
+    {% if block.settings.link != blank %}
+      </a>
+    {% elsif enable_lightbox and image != blank %}
         <span class="media-gallery__zoom-icon" aria-hidden="true">
           {% render 'icons', icon: 'expand' %}
         </span>
