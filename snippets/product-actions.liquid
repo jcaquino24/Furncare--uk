@@ -30,6 +30,7 @@
   endcapture
 
   if section
+    assign show_estimated_delivery = section.settings.show_estimated_delivery
     assign show_design_services = section.settings.show_design_services
     if section.settings.design_services_text != blank
       assign design_services_text = section.settings.design_services_text
@@ -46,6 +47,19 @@
 -%}
 
 <div class="product-actions">
+  {% if show_estimated_delivery %}
+    {% assign current_variant = product.selected_variant | default: product.selected_or_first_available_variant %}
+    {% assign delivered_within = current_variant.metafields.custom.delivered_within.value | default: product.metafields.custom.delivered_within.value %}
+    <div
+      class="product-actions__button product-actions__delivery"
+      data-product-delivery
+      data-delivery-fallback="{{ product.metafields.custom.delivered_within.value | escape }}"
+      {% if delivered_within == blank %}hidden{% endif %}
+    >
+      {% render 'icons', icon: 'delivery' %}
+      <span class="eyebrow-2xs">{{ 'product.actions.white_glove_delivery' | t }} <span data-product-delivery-value>{{ delivered_within | escape }}</span></span>
+    </div>
+  {% endif %}
   {% comment %} Need Help? Contact Us - Only shows if contact form HTML is defined {% endcomment %}
   {% if use_alt_form != blank %}
     <button
@@ -121,3 +135,17 @@
     </button>
   {% endif %}
 </div>
+
+{% stylesheet %}
+  .product-actions .product-actions__delivery {
+    cursor: default;
+    height: auto;
+    min-height: var(--spacing-2xl);
+  }
+  .product-actions .product-actions__delivery[hidden] {
+    display: none;
+  }
+  .product-actions .product-actions__delivery:hover svg:last-child {
+    transform: none;
+  }
+{% endstylesheet %}

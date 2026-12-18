@@ -101,6 +101,7 @@
       "including_vat": "Including VAT"
     },
     "actions": {
+      "white_glove_delivery": "White glove delivery",
       "design_services": "Not Sure? Check our Interior Design Services",
       "view_package": "View Complete Package",
       "contact_us": "Contact Us",

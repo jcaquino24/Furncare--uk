@@ -46,6 +46,9 @@
     "sale": "Sale"
   },
   "product": {
+    "actions": {
+      "white_glove_delivery": "Livraison avec service haut de gamme"
+    },
     "add_to_cart": "Add to cart",
     "sold_out": "Sold out",
     "customers_also_bought": "Customers also bought",

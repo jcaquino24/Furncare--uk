@@ -130,6 +130,7 @@
               data-variant-name="{{ variant.title | escape }}"
               data-variant-sku="{{ variant.sku | escape }}"
               data-variant-custom-text="{{ variant.metafields.custom.custom_product_text.value | escape }}"
+              data-variant-delivered-within="{{ variant.metafields.custom.delivered_within.value | escape }}"
               data-variant-inventory="{{ variant.inventory_quantity }}"
               data-variant-price="{{ variant.price | money | escape }}"
               data-variant-compare-price="{% if variant.compare_at_price > variant.price %}{{ variant.compare_at_price | money | escape }}{% endif %}"
@@ -166,6 +167,7 @@
             "inventory_quantity": {{ variant.inventory_quantity | default: 0 }},
             "sku": {{ variant.sku | json }},
             "custom_text": {{ variant.metafields.custom.custom_product_text.value | json }},
+            "delivered_within": {{ variant.metafields.custom.delivered_within.value | json }},
             "price": {{ variant.price | money | json }},
             "compare_at_price": {% if variant.compare_at_price > variant.price %}{{ variant.compare_at_price | money | json }}{% else %}null{% endif %},
             "featured_image": {% if variant_img %}{{ variant_img | image_url: width: 120 | json }}{% else %}null{% endif %},
@@ -194,6 +196,14 @@
           window.history.replaceState(window.history.state, '', url.toString());
         }
 
+        function updateDelivery(productRoot, variantDelivery) {
+          var delivery = productRoot.querySelector('[data-product-delivery]');
+          if (!delivery) return;
+          var value = variantDelivery || delivery.dataset.deliveryFallback || '';
+          delivery.querySelector('[data-product-delivery-value]').textContent = value;
+          delivery.hidden = !value;
+        }
+
         if (!isSplit || variants.length === 0) {
           // Legacy single list mode
           selector.addEventListener('click', function (event) {
@@ -201,6 +211,7 @@
             if (!button || button.disabled) return;
             
             var productRoot = selector.closest('uwp-product') || document;
+            updateDelivery(productRoot, button.dataset.variantDeliveredWithin);
             var variantInput = productRoot.querySelector('input[name="id"]');
             var selectedVariantName = selector.querySelector('[data-selected-variant-name]');
             if (selectedVariantName) selectedVariantName.textContent = button.dataset.variantName;
@@ -380,6 +391,7 @@
         }
 
         function applyVariantChange(variant) {
+          updateDelivery(productRoot, variant.delivered_within);
           var variantInput = productRoot.querySelector('input[name="id"]');
           if (variantInput && String(variantInput.value) !== String(variant.id)) {
             variantInput.value = variant.id;
