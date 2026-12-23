@@ -145,23 +145,37 @@
 {%- endfor -%}
 
 {%- assign collection_popup_blocks = section.blocks | where: "type", "collection_popup" -%}
-{%- assign collection_popup_count = collection_popup_blocks.size -%}
-{%- if collection_popup_count > 3 -%}
-  {%- assign collection_popup_count = 3 -%}
-{%- endif -%}
+{%- assign collection_popup_count = 0 -%}
+{%- for block in collection_popup_blocks -%}
+  {%- if block.settings.collection != blank -%}
+    {%- assign collection_popup_count = collection_popup_count | plus: 1 -%}
+    {%- if collection_popup_count == 4 -%}
+      {%- break -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
 {%- assign collection_popup_class = 'product-collection-popup__buttons' -%}
 {%- if collection_popup_count == 1 -%}
   {%- assign collection_popup_class = collection_popup_class | append: ' product-collection-popup__buttons--one' -%}
 {%- elsif collection_popup_count == 2 -%}
   {%- assign collection_popup_class = collection_popup_class | append: ' product-collection-popup__buttons--two' -%}
+{%- elsif collection_popup_count == 4 -%}
+  {%- assign collection_popup_class = collection_popup_class | append: ' product-collection-popup__buttons--four' -%}
 {%- else -%}
   {%- assign collection_popup_class = collection_popup_class | append: ' product-collection-popup__buttons--three' -%}
 {%- endif -%}
 
 {%- if collection_popup_count > 0 and section.settings.show_collection_popup -%}
   <div class="{{ collection_popup_class }}">
-    {%- for block in collection_popup_blocks limit: 3 -%}
-      {% render 'product-collection-popup-block', product: product, block: block, section: section, section_id: section_id %}
+    {%- assign collection_popup_rendered = 0 -%}
+    {%- for block in collection_popup_blocks -%}
+      {%- if block.settings.collection != blank -%}
+        {% render 'product-collection-popup-block', product: product, block: block, section: section, section_id: section_id %}
+        {%- assign collection_popup_rendered = collection_popup_rendered | plus: 1 -%}
+        {%- if collection_popup_rendered == 4 -%}
+          {%- break -%}
+        {%- endif -%}
+      {%- endif -%}
     {%- endfor -%}
   </div>
 {%- endif -%}
