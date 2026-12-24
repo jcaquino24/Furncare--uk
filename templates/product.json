@@ -809,14 +809,14 @@
           "type": "collection_popup",
           "settings": {
             "collection": "{{ product.metafields.custom.collection_popup.value }}",
-            "button_text": "Browse collection",
+            "button_text": "Browse Base Options",
             "button_subtext": "",
             "button_border": "1px solid #d9d9d9",
             "button_background_color": "#FFFEF8",
             "button_text_color": "#1a1a1a",
             "button_font_size": 14,
             "button_font_weight": "400",
-            "modal_title": "",
+            "modal_title": "Choose Your Perfect Base",
             "modal_description": "",
             "products_limit": 8
           }
