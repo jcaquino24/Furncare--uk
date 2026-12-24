@@ -810,14 +810,14 @@
           "settings": {
             "collection": "{{ product.metafields.custom.collection_popup.value }}",
             "button_text": "Browse collection",
-            "button_subtext": "View products without leaving the product page",
+            "button_subtext": "",
             "button_border": "1px solid #d9d9d9",
-            "button_background_color": "#f9f7f0",
+            "button_background_color": "#FFFEF8",
             "button_text_color": "#1a1a1a",
-            "button_font_size": 16,
-            "button_font_weight": "700",
-            "modal_title": "Products in collection",
-            "modal_description": "Explore this collection without leaving the product page.",
+            "button_font_size": 14,
+            "button_font_weight": "400",
+            "modal_title": "",
+            "modal_description": "",
             "products_limit": 8
           }
         },
@@ -828,7 +828,7 @@
             "button_text": "Browse Finish Options",
             "button_subtext": "",
             "button_border": "1px solid #d9d9d9",
-            "button_background_color": "#f9f7f0",
+            "button_background_color": "#FFFEF8",
             "button_text_color": "#1a1a1a",
             "button_font_size": 14,
             "button_font_weight": "400",
@@ -844,7 +844,7 @@
             "button_text": "Browse Handle Options",
             "button_subtext": "",
             "button_border": "1px solid #d9d9d9",
-            "button_background_color": "#f9f7f0",
+            "button_background_color": "#FFFEF8",
             "button_text_color": "#1a1a1a",
             "button_font_size": 14,
             "button_font_weight": "400",
@@ -853,19 +853,19 @@
             "products_limit": 8
           }
         },
-        "collection_popup_Uiw9iD": {
+        "collection_popup_MHrK7m": {
           "type": "collection_popup",
           "settings": {
             "collection": "{{ product.metafields.custom.collection_popup4.value }}",
             "button_text": "Browse collection",
-            "button_subtext": "View products without leaving the product page",
+            "button_subtext": "",
             "button_border": "1px solid #d9d9d9",
-            "button_background_color": "#f9f7f0",
+            "button_background_color": "#FFFEF8",
             "button_text_color": "#1a1a1a",
-            "button_font_size": 16,
-            "button_font_weight": "700",
-            "modal_title": "Products in collection",
-            "modal_description": "Explore this collection without leaving the product page.",
+            "button_font_size": 14,
+            "button_font_weight": "400",
+            "modal_title": "",
+            "modal_description": "",
             "products_limit": 8
           }
         }
@@ -888,7 +888,7 @@
         "collection_popup_zNR9hT",
         "collection_popup_JWV3wg",
         "collection_popup_mhGKXY",
-        "collection_popup_Uiw9iD"
+        "collection_popup_MHrK7m"
       ],
       "settings": {
         "use_text_blocks": true,
